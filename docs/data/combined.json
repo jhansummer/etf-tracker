@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "etf_keys": [
     "time",
     "koact",
@@ -102131,6 +102131,639 @@
           }
         ],
         "total_holdings": 45
+      },
+      {
+        "date": "2026-12-02",
+        "etf": "TIME",
+        "code": "426030",
+        "nav": 1748580882.0,
+        "aum_billion": 20070,
+        "holdings": [
+          {
+            "ticker": "GOOGL",
+            "name": "Alphabet Inc",
+            "shares": 123,
+            "value_krw": 48143636,
+            "weight": 6.85,
+            "sector": "빅테크",
+            "prev_shares": 104,
+            "prev_weight": 5.56,
+            "weight_chg": 1.29,
+            "shares_chg_pct": 18.27,
+            "signal": "buy"
+          },
+          {
+            "ticker": "MSFT",
+            "name": "Microsoft Corp",
+            "shares": 74,
+            "value_krw": 47809618,
+            "weight": 6.8,
+            "sector": "빅테크",
+            "prev_shares": 74,
+            "prev_weight": 7.1,
+            "weight_chg": -0.3,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AMZN",
+            "name": "Amazon.com Inc",
+            "shares": 139,
+            "value_krw": 47693000,
+            "weight": 6.78,
+            "sector": "빅테크",
+            "prev_shares": 138,
+            "prev_weight": 6.82,
+            "weight_chg": -0.04,
+            "shares_chg_pct": 0.72,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AAPL",
+            "name": "Apple Inc",
+            "shares": 101,
+            "value_krw": 47413379,
+            "weight": 6.75,
+            "sector": "빅테크",
+            "prev_shares": 100,
+            "prev_weight": 6.98,
+            "weight_chg": -0.23,
+            "shares_chg_pct": 1.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BE",
+            "name": "Bloom Energy Corp",
+            "shares": 158,
+            "value_krw": 40316569,
+            "weight": 5.74,
+            "sector": "에너지",
+            "prev_shares": 102,
+            "prev_weight": 3.24,
+            "weight_chg": 2.5,
+            "shares_chg_pct": 54.9,
+            "signal": "buy"
+          },
+          {
+            "ticker": "TSLA",
+            "name": "Tesla Inc",
+            "shares": 63,
+            "value_krw": 34564783,
+            "weight": 4.92,
+            "sector": "빅테크",
+            "prev_shares": 63,
+            "prev_weight": 4.9,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "META",
+            "name": "Meta Platforms Inc",
+            "shares": 41,
+            "value_krw": 34441827,
+            "weight": 4.9,
+            "sector": "빅테크",
+            "prev_shares": 32,
+            "prev_weight": 3.92,
+            "weight_chg": 0.98,
+            "shares_chg_pct": 28.12,
+            "signal": "buy"
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices Inc",
+            "shares": 40,
+            "value_krw": 22691162,
+            "weight": 3.23,
+            "sector": "반도체",
+            "prev_shares": 46,
+            "prev_weight": 3.8,
+            "weight_chg": -0.57,
+            "shares_chg_pct": -13.04,
+            "signal": "sell"
+          },
+          {
+            "ticker": "NVDA",
+            "name": "NVIDIA Corp",
+            "shares": 112,
+            "value_krw": 22657214,
+            "weight": 3.22,
+            "sector": "반도체",
+            "prev_shares": 129,
+            "prev_weight": 3.78,
+            "weight_chg": -0.56,
+            "shares_chg_pct": -13.18,
+            "signal": "sell"
+          },
+          {
+            "ticker": "NQZ6",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "shares": 0,
+            "value_krw": 21562783,
+            "weight": 3.07,
+            "sector": "미분류",
+            "prev_shares": 0,
+            "prev_weight": 3.12,
+            "weight_chg": -0.05,
+            "signal": "price_effect",
+            "shares_chg_pct": null
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks Inc",
+            "shares": 40,
+            "value_krw": 21427654,
+            "weight": 3.05,
+            "sector": "미분류",
+            "prev_shares": 40,
+            "prev_weight": 2.85,
+            "weight_chg": 0.2,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ANT",
+            "name": "Anthropic PBC",
+            "shares": 144,
+            "value_krw": 20327521,
+            "weight": 2.89,
+            "sector": "미분류",
+            "prev_shares": 93,
+            "prev_weight": 1.66,
+            "weight_chg": 1.23,
+            "shares_chg_pct": 54.84,
+            "signal": "buy"
+          },
+          {
+            "ticker": "SPCX",
+            "name": "Space Exploration Technologies Corp",
+            "shares": 111,
+            "value_krw": 20301424,
+            "weight": 2.89,
+            "sector": "미분류",
+            "prev_shares": 110,
+            "prev_weight": 2.86,
+            "weight_chg": 0.03,
+            "shares_chg_pct": 0.91,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom Inc",
+            "shares": 44,
+            "value_krw": 18922386,
+            "weight": 2.69,
+            "sector": "반도체",
+            "prev_shares": 44,
+            "prev_weight": 2.67,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "PLTR",
+            "name": "Palantir Technologies Inc",
+            "shares": 73,
+            "value_krw": 16301044,
+            "weight": 2.32,
+            "sector": "소프트웨어",
+            "prev_shares": 72,
+            "prev_weight": 2.41,
+            "weight_chg": -0.09,
+            "shares_chg_pct": 1.39,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "QCOM",
+            "name": "QUALCOMM Inc",
+            "shares": 67,
+            "value_krw": 15169138,
+            "weight": 2.16,
+            "sector": "미분류",
+            "prev_shares": 82,
+            "prev_weight": 2.86,
+            "weight_chg": -0.7,
+            "shares_chg_pct": -18.29,
+            "signal": "sell"
+          },
+          {
+            "ticker": "CRWD",
+            "name": "Crowdstrike Holdings Inc",
+            "shares": 45,
+            "value_krw": 14037829,
+            "weight": 2.0,
+            "sector": "소프트웨어",
+            "prev_shares": 44,
+            "prev_weight": 1.86,
+            "weight_chg": 0.14,
+            "shares_chg_pct": 2.27,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SKHY",
+            "name": "SK hynix Inc",
+            "shares": 76,
+            "value_krw": 12845877,
+            "weight": 1.83,
+            "sector": "미분류",
+            "prev_shares": 75,
+            "prev_weight": 1.74,
+            "weight_chg": 0.09,
+            "shares_chg_pct": 1.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TXN",
+            "name": "Texas Instruments Inc",
+            "shares": 34,
+            "value_krw": 12824660,
+            "weight": 1.82,
+            "sector": "미분류",
+            "prev_shares": 43,
+            "prev_weight": 2.36,
+            "weight_chg": -0.54,
+            "shares_chg_pct": -20.93,
+            "signal": "sell"
+          },
+          {
+            "ticker": "INTC",
+            "name": "Intel Corp",
+            "shares": 162,
+            "value_krw": 12717829,
+            "weight": 1.81,
+            "sector": "반도체",
+            "prev_shares": 161,
+            "prev_weight": 1.8,
+            "weight_chg": 0.01,
+            "shares_chg_pct": 0.62,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "OKTA",
+            "name": "Okta Inc",
+            "shares": 39,
+            "value_krw": 11181409,
+            "weight": 1.59,
+            "sector": "미분류",
+            "prev_shares": 39,
+            "prev_weight": 1.57,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ANET",
+            "name": "Arista Networks Inc",
+            "shares": 42,
+            "value_krw": 10143948,
+            "weight": 1.44,
+            "sector": "미분류",
+            "prev_shares": 41,
+            "prev_weight": 1.39,
+            "weight_chg": 0.05,
+            "shares_chg_pct": 2.44,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "MU",
+            "name": "Micron Technology Inc",
+            "shares": 11,
+            "value_krw": 10071809,
+            "weight": 1.43,
+            "sector": "반도체",
+            "prev_shares": 11,
+            "prev_weight": 1.39,
+            "weight_chg": 0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "LLY",
+            "name": "Eli Lilly & Co",
+            "shares": 5,
+            "value_krw": 9245038,
+            "weight": 1.32,
+            "sector": "바이오",
+            "prev_shares": 7,
+            "prev_weight": 1.9,
+            "weight_chg": -0.58,
+            "shares_chg_pct": -28.57,
+            "signal": "sell"
+          },
+          {
+            "ticker": "STX",
+            "name": "Seagate Technology Holdings PLC",
+            "shares": 12,
+            "value_krw": 8968520,
+            "weight": 1.28,
+            "sector": "스토리지",
+            "prev_shares": 11,
+            "prev_weight": 1.09,
+            "weight_chg": 0.19,
+            "shares_chg_pct": 9.09,
+            "signal": "buy"
+          },
+          {
+            "ticker": "WDC",
+            "name": "Western Digital Corp",
+            "shares": 18,
+            "value_krw": 7677243,
+            "weight": 1.09,
+            "sector": "스토리지",
+            "prev_shares": 18,
+            "prev_weight": 1.02,
+            "weight_chg": 0.07,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "XEL",
+            "name": "Xcel Energy Inc",
+            "shares": 69,
+            "value_krw": 7391442,
+            "weight": 1.05,
+            "sector": "미분류",
+            "prev_shares": 101,
+            "prev_weight": 1.6,
+            "weight_chg": -0.55,
+            "shares_chg_pct": -31.68,
+            "signal": "sell"
+          },
+          {
+            "ticker": "QNT",
+            "name": "Quantinuum Inc",
+            "shares": 136,
+            "value_krw": 6663917,
+            "weight": 0.95,
+            "sector": "미분류",
+            "prev_shares": 135,
+            "prev_weight": 0.89,
+            "weight_chg": 0.06,
+            "shares_chg_pct": 0.74,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TSM",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "shares": 13,
+            "value_krw": 6298723,
+            "weight": 0.9,
+            "sector": "반도체",
+            "prev_shares": 27,
+            "prev_weight": 1.86,
+            "weight_chg": -0.96,
+            "shares_chg_pct": -51.85,
+            "signal": "sell"
+          },
+          {
+            "ticker": "GEV",
+            "name": "GE Vernova Inc",
+            "shares": 6,
+            "value_krw": 6176390,
+            "weight": 0.88,
+            "sector": "에너지",
+            "prev_shares": 13,
+            "prev_weight": 1.86,
+            "weight_chg": -0.98,
+            "shares_chg_pct": -53.85,
+            "signal": "sell"
+          },
+          {
+            "ticker": "NEE",
+            "name": "NextEra Energy Inc",
+            "shares": 53,
+            "value_krw": 5974080,
+            "weight": 0.85,
+            "sector": "미분류",
+            "prev_shares": 53,
+            "prev_weight": 0.88,
+            "weight_chg": -0.03,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ALAB",
+            "name": "Astera Labs Inc",
+            "shares": 20,
+            "value_krw": 5814948,
+            "weight": 0.83,
+            "sector": "미분류",
+            "prev_shares": 20,
+            "prev_weight": 0.81,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "IONQ",
+            "name": "IonQ Inc",
+            "shares": 155,
+            "value_krw": 5397624,
+            "weight": 0.77,
+            "sector": "미분류",
+            "prev_shares": 154,
+            "prev_weight": 0.75,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CSCO",
+            "name": "Cisco Systems Inc",
+            "shares": 41,
+            "value_krw": 5335337,
+            "weight": 0.76,
+            "sector": "미분류",
+            "prev_shares": 41,
+            "prev_weight": 0.77,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BSP",
+            "name": "Bending Spoons SpA",
+            "shares": 93,
+            "value_krw": 5316639,
+            "weight": 0.76,
+            "sector": "미분류",
+            "prev_shares": 93,
+            "prev_weight": 0.82,
+            "weight_chg": -0.06,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "DELL",
+            "name": "Dell Technologies Inc",
+            "shares": 12,
+            "value_krw": 5225894,
+            "weight": 0.74,
+            "sector": "미분류",
+            "prev_shares": 11,
+            "prev_weight": 0.68,
+            "weight_chg": 0.06,
+            "shares_chg_pct": 9.09,
+            "signal": "buy"
+          },
+          {
+            "ticker": "SNDK",
+            "name": "Sandisk Corp",
+            "shares": 40,
+            "value_krw": 4764942,
+            "weight": 0.68,
+            "sector": "스토리지",
+            "prev_shares": 40,
+            "prev_weight": 0.66,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CRWV",
+            "name": "CoreWeave Inc",
+            "shares": 71,
+            "value_krw": 4515582,
+            "weight": 0.64,
+            "sector": "AI/클라우드",
+            "prev_shares": 70,
+            "prev_weight": 0.6,
+            "weight_chg": 0.04,
+            "shares_chg_pct": 1.43,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "MRVL",
+            "name": "Marvell Technology Inc",
+            "shares": 23,
+            "value_krw": 4420408,
+            "weight": 0.63,
+            "sector": "반도체",
+            "prev_shares": 22,
+            "prev_weight": 0.6,
+            "weight_chg": 0.03,
+            "shares_chg_pct": 4.55,
+            "signal": "buy"
+          },
+          {
+            "ticker": "LITE",
+            "name": "Lumentum Holdings Inc",
+            "shares": 6,
+            "value_krw": 4382017,
+            "weight": 0.62,
+            "sector": "광통신",
+            "prev_shares": 6,
+            "prev_weight": 0.6,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NBIS",
+            "name": "Nebius Group NV",
+            "shares": 34,
+            "value_krw": 4298181,
+            "weight": 0.61,
+            "sector": "소프트웨어",
+            "prev_shares": 34,
+            "prev_weight": 0.59,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AGLT",
+            "name": "Agility Robotics Inc",
+            "shares": 394,
+            "value_krw": 4242565,
+            "weight": 0.6,
+            "sector": "미분류",
+            "prev_shares": 386,
+            "prev_weight": 0.5,
+            "weight_chg": 0.1,
+            "shares_chg_pct": 2.07,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "KLAC",
+            "name": "KLA Corp",
+            "shares": 21,
+            "value_krw": 4064987,
+            "weight": 0.58,
+            "sector": "반도체",
+            "prev_shares": 39,
+            "prev_weight": 1.07,
+            "weight_chg": -0.49,
+            "shares_chg_pct": -46.15,
+            "signal": "sell"
+          },
+          {
+            "ticker": "TER",
+            "name": "Teradyne Inc",
+            "shares": 11,
+            "value_krw": 3451307,
+            "weight": 0.49,
+            "sector": "반도체",
+            "prev_shares": 11,
+            "prev_weight": 0.48,
+            "weight_chg": 0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "LIN",
+            "name": "Linde PLC",
+            "shares": 0,
+            "value_krw": 0,
+            "weight": 0,
+            "sector": "미분류",
+            "signal": "removed",
+            "prev_weight": 0.52,
+            "weight_chg": -0.52,
+            "shares_chg_pct": null,
+            "prev_shares": 5
+          }
+        ],
+        "sectors": [
+          {
+            "sector": "빅테크",
+            "weight": 37.0
+          },
+          {
+            "sector": "미분류",
+            "weight": 28.05
+          },
+          {
+            "sector": "반도체",
+            "weight": 14.98
+          },
+          {
+            "sector": "에너지",
+            "weight": 6.62
+          },
+          {
+            "sector": "소프트웨어",
+            "weight": 4.93
+          },
+          {
+            "sector": "스토리지",
+            "weight": 3.05
+          },
+          {
+            "sector": "바이오",
+            "weight": 1.32
+          },
+          {
+            "sector": "AI/클라우드",
+            "weight": 0.64
+          },
+          {
+            "sector": "광통신",
+            "weight": 0.62
+          }
+        ],
+        "total_holdings": 44
       }
     ],
     "history": {
@@ -102959,6 +103592,11 @@
           "date": "2026-12-01",
           "weight": 0.66,
           "shares": 40
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.68,
+          "shares": 40
         }
       ],
       "LITE": [
@@ -103785,6 +104423,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.6,
+          "shares": 6
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.62,
           "shares": 6
         }
       ],
@@ -104613,6 +105256,11 @@
           "date": "2026-12-01",
           "weight": 3.78,
           "shares": 129
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.22,
+          "shares": 112
         }
       ],
       "CIEN": [
@@ -105682,6 +106330,11 @@
           "date": "2026-12-01",
           "weight": 5.56,
           "shares": 104
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 6.85,
+          "shares": 123
         }
       ],
       "COIN": [
@@ -107331,6 +107984,11 @@
           "date": "2026-12-01",
           "weight": 3.24,
           "shares": 102
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 5.74,
+          "shares": 158
         }
       ],
       "ASML": [
@@ -108992,6 +109650,11 @@
           "date": "2026-12-01",
           "weight": 1.39,
           "shares": 11
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.43,
+          "shares": 11
         }
       ],
       "AXTI": [
@@ -109841,6 +110504,11 @@
           "date": "2026-12-01",
           "weight": 1.86,
           "shares": 27
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.9,
+          "shares": 13
         }
       ],
       "LRCX": [
@@ -113165,6 +113833,11 @@
           "date": "2026-12-01",
           "weight": 1.86,
           "shares": 13
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.88,
+          "shares": 6
         }
       ],
       "GLW": [
@@ -114569,6 +115242,11 @@
           "date": "2026-12-01",
           "weight": 1.02,
           "shares": 18
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.09,
+          "shares": 18
         }
       ],
       "STX": [
@@ -115396,6 +116074,11 @@
           "date": "2026-12-01",
           "weight": 1.09,
           "shares": 11
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.28,
+          "shares": 12
         }
       ],
       "ASTS": [
@@ -117543,6 +118226,11 @@
           "date": "2026-12-01",
           "weight": 4.9,
           "shares": 63
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 4.92,
+          "shares": 63
         }
       ],
       "RKLB": [
@@ -119584,6 +120272,11 @@
           "date": "2026-12-01",
           "weight": 3.92,
           "shares": 32
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 4.9,
+          "shares": 41
         }
       ],
       "INTC": [
@@ -120411,6 +121104,11 @@
           "date": "2026-12-01",
           "weight": 1.8,
           "shares": 161
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.81,
+          "shares": 162
         }
       ],
       "IPGP": [
@@ -121284,6 +121982,11 @@
         {
           "date": "2026-12-01",
           "weight": 2.67,
+          "shares": 44
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.69,
           "shares": 44
         }
       ],
@@ -122206,6 +122909,11 @@
           "date": "2026-12-01",
           "weight": 6.82,
           "shares": 138
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 6.78,
+          "shares": 139
         }
       ],
       "LLY": [
@@ -122848,6 +123556,11 @@
           "date": "2026-12-01",
           "weight": 1.9,
           "shares": 7
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.32,
+          "shares": 5
         }
       ],
       "FANG": [
@@ -123127,6 +123840,11 @@
           "date": "2026-12-01",
           "weight": 1.86,
           "shares": 44
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.0,
+          "shares": 45
         }
       ],
       "AMAT": [
@@ -124476,6 +125194,11 @@
           "date": "2026-12-01",
           "weight": 6.98,
           "shares": 100
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 6.75,
+          "shares": 101
         }
       ],
       "MSFT": [
@@ -125302,6 +126025,11 @@
         {
           "date": "2026-12-01",
           "weight": 7.1,
+          "shares": 74
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 6.8,
           "shares": 74
         }
       ],
@@ -126782,6 +127510,11 @@
           "date": "2026-12-01",
           "weight": 3.8,
           "shares": 46
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.23,
+          "shares": 40
         }
       ],
       "TER": [
@@ -127318,6 +128051,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.48,
+          "shares": 11
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.49,
           "shares": 11
         }
       ],
@@ -128159,6 +128897,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.59,
+          "shares": 34
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.61,
           "shares": 34
         }
       ],
@@ -129694,6 +130437,11 @@
           "date": "2026-12-01",
           "weight": 0.6,
           "shares": 22
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.63,
+          "shares": 23
         }
       ],
       "CRDO": [
@@ -131142,6 +131890,11 @@
           "date": "2026-12-01",
           "weight": 0.68,
           "shares": 11
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.74,
+          "shares": 12
         }
       ],
       "QCOM": [
@@ -131779,6 +132532,11 @@
           "date": "2026-12-01",
           "weight": 2.86,
           "shares": 82
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.16,
+          "shares": 67
         }
       ],
       "APP": [
@@ -132780,6 +133538,11 @@
           "date": "2026-12-01",
           "weight": 2.86,
           "shares": 110
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.89,
+          "shares": 111
         }
       ],
       "CRWV": [
@@ -133357,6 +134120,11 @@
           "date": "2026-12-01",
           "weight": 0.6,
           "shares": 70
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.64,
+          "shares": 71
         }
       ],
       "ALAB": [
@@ -133933,6 +134701,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.81,
+          "shares": 20
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.83,
           "shares": 20
         }
       ],
@@ -134633,6 +135406,11 @@
           "date": "2026-12-01",
           "weight": 1.07,
           "shares": 39
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.58,
+          "shares": 21
         }
       ],
       "SKHY": [
@@ -135105,6 +135883,11 @@
           "date": "2026-12-01",
           "weight": 1.74,
           "shares": 75
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.83,
+          "shares": 76
         }
       ],
       "PANW": [
@@ -135452,6 +136235,11 @@
           "date": "2026-12-01",
           "weight": 2.85,
           "shares": 40
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.05,
+          "shares": 40
         }
       ],
       "TXN": [
@@ -135599,6 +136387,11 @@
           "date": "2026-12-01",
           "weight": 2.36,
           "shares": 43
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.82,
+          "shares": 34
         }
       ],
       "COST": [
@@ -136200,6 +136993,11 @@
           "date": "2026-12-01",
           "weight": 2.41,
           "shares": 72
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.32,
+          "shares": 73
         }
       ],
       "SNOW": [
@@ -136811,6 +137609,11 @@
           "date": "2026-12-01",
           "weight": 3.12,
           "shares": 0
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.07,
+          "shares": 0
         }
       ],
       "NTRA": [
@@ -137217,6 +138020,11 @@
           "date": "2026-12-01",
           "weight": 1.57,
           "shares": 39
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.59,
+          "shares": 39
         }
       ],
       "P": [
@@ -137386,6 +138194,11 @@
           "date": "2026-12-01",
           "weight": 0.77,
           "shares": 41
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.76,
+          "shares": 41
         }
       ],
       "XEL": [
@@ -137473,6 +138286,11 @@
           "date": "2026-12-01",
           "weight": 1.6,
           "shares": 101
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.05,
+          "shares": 69
         }
       ],
       "NEE": [
@@ -137559,6 +138377,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.88,
+          "shares": 53
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.85,
           "shares": 53
         }
       ],
@@ -137709,6 +138532,11 @@
           "date": "2026-12-01",
           "weight": 0.89,
           "shares": 135
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.95,
+          "shares": 136
         }
       ],
       "IONQ": [
@@ -137776,6 +138604,11 @@
           "date": "2026-12-01",
           "weight": 0.75,
           "shares": 154
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.77,
+          "shares": 155
         }
       ],
       "ANET": [
@@ -137838,6 +138671,11 @@
           "date": "2026-12-01",
           "weight": 1.39,
           "shares": 41
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.44,
+          "shares": 42
         }
       ],
       "BSP": [
@@ -137874,6 +138712,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.82,
+          "shares": 93
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.76,
           "shares": 93
         }
       ],
@@ -137912,6 +138755,11 @@
           "date": "2026-12-01",
           "weight": 1.66,
           "shares": 93
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.89,
+          "shares": 144
         }
       ],
       "AGLT": [
@@ -137919,6 +138767,11 @@
           "date": "2026-12-01",
           "weight": 0.5,
           "shares": 386
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.6,
+          "shares": 394
         }
       ]
     }
@@ -639614,6 +640467,812 @@
           }
         ],
         "total_holdings": 58
+      },
+      {
+        "date": "2026-12-02",
+        "etf": "TIME 코스닥",
+        "code": "0162Y0",
+        "nav": 17727871391.0,
+        "aum_billion": 2036,
+        "holdings": [
+          {
+            "ticker": "277810",
+            "name": "레인보우로보틱스",
+            "shares": 29,
+            "value_krw": 16936000,
+            "weight": 5.76,
+            "sector": "로봇",
+            "prev_shares": 29,
+            "prev_weight": 5.69,
+            "weight_chg": 0.07,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "222800",
+            "name": "심텍",
+            "shares": 114,
+            "value_krw": 12961800,
+            "weight": 4.41,
+            "sector": "반도체소재",
+            "prev_shares": 114,
+            "prev_weight": 4.35,
+            "weight_chg": 0.06,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "108490",
+            "name": "로보티즈",
+            "shares": 43,
+            "value_krw": 12878500,
+            "weight": 4.38,
+            "sector": "로봇",
+            "prev_shares": 43,
+            "prev_weight": 4.49,
+            "weight_chg": -0.11,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "196170",
+            "name": "알테오젠",
+            "shares": 60,
+            "value_krw": 11448000,
+            "weight": 3.9,
+            "sector": "바이오",
+            "prev_shares": 60,
+            "prev_weight": 3.98,
+            "weight_chg": -0.08,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "086520",
+            "name": "에코프로",
+            "shares": 151,
+            "value_krw": 11158900,
+            "weight": 3.8,
+            "sector": "2차전지",
+            "prev_shares": 151,
+            "prev_weight": 3.9,
+            "weight_chg": -0.1,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "053800",
+            "name": "안랩",
+            "shares": 56,
+            "value_krw": 10332000,
+            "weight": 3.52,
+            "sector": "미분류",
+            "prev_shares": 56,
+            "prev_weight": 3.42,
+            "weight_chg": 0.1,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "356860",
+            "name": "티엘비",
+            "shares": 229,
+            "value_krw": 9904250,
+            "weight": 3.37,
+            "sector": "반도체소재",
+            "prev_shares": 229,
+            "prev_weight": 3.29,
+            "weight_chg": 0.08,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "064290",
+            "name": "인텍플러스",
+            "shares": 200,
+            "value_krw": 8830000,
+            "weight": 3.01,
+            "sector": "미분류",
+            "prev_shares": 200,
+            "prev_weight": 2.81,
+            "weight_chg": 0.2,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "247540",
+            "name": "에코프로비엠",
+            "shares": 89,
+            "value_krw": 8294800,
+            "weight": 2.82,
+            "sector": "2차전지",
+            "prev_shares": 89,
+            "prev_weight": 2.9,
+            "weight_chg": -0.08,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "437730",
+            "name": "삼현",
+            "shares": 120,
+            "value_krw": 8172000,
+            "weight": 2.78,
+            "sector": "산업재",
+            "prev_shares": 120,
+            "prev_weight": 2.83,
+            "weight_chg": -0.05,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "058610",
+            "name": "에스피지",
+            "shares": 80,
+            "value_krw": 8016000,
+            "weight": 2.73,
+            "sector": "산업재",
+            "prev_shares": 80,
+            "prev_weight": 2.69,
+            "weight_chg": 0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "059090",
+            "name": "미코",
+            "shares": 399,
+            "value_krw": 7748580,
+            "weight": 2.64,
+            "sector": "미분류",
+            "prev_shares": 399,
+            "prev_weight": 2.43,
+            "weight_chg": 0.21,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "420770",
+            "name": "기가비스",
+            "shares": 89,
+            "value_krw": 7378100,
+            "weight": 2.51,
+            "sector": "미분류",
+            "prev_shares": 89,
+            "prev_weight": 2.51,
+            "weight_chg": 0.0,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "218410",
+            "name": "RFHIC",
+            "shares": 99,
+            "value_krw": 7009200,
+            "weight": 2.39,
+            "sector": "반도체",
+            "prev_shares": 99,
+            "prev_weight": 2.46,
+            "weight_chg": -0.07,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "036930",
+            "name": "주성엔지니어링",
+            "shares": 40,
+            "value_krw": 6548000,
+            "weight": 2.23,
+            "sector": "반도체장비",
+            "prev_shares": 40,
+            "prev_weight": 2.28,
+            "weight_chg": -0.05,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "295310",
+            "name": "에이치브이엠",
+            "shares": 100,
+            "value_krw": 6220000,
+            "weight": 2.12,
+            "sector": "반도체장비",
+            "prev_shares": 100,
+            "prev_weight": 2.15,
+            "weight_chg": -0.03,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "126340",
+            "name": "비나텍",
+            "shares": 50,
+            "value_krw": 5905000,
+            "weight": 2.01,
+            "sector": "전자부품",
+            "prev_shares": 50,
+            "prev_weight": 1.63,
+            "weight_chg": 0.38,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "226950",
+            "name": "올릭스",
+            "shares": 50,
+            "value_krw": 5565000,
+            "weight": 1.89,
+            "sector": "바이오",
+            "prev_shares": 50,
+            "prev_weight": 1.94,
+            "weight_chg": -0.05,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "290550",
+            "name": "디케이티",
+            "shares": 150,
+            "value_krw": 5257500,
+            "weight": 1.79,
+            "sector": "미분류",
+            "prev_shares": 150,
+            "prev_weight": 1.83,
+            "weight_chg": -0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "166090",
+            "name": "하나머티리얼즈",
+            "shares": 119,
+            "value_krw": 5218150,
+            "weight": 1.78,
+            "sector": "반도체소재",
+            "prev_shares": 119,
+            "prev_weight": 1.86,
+            "weight_chg": -0.08,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "031980",
+            "name": "피에스케이홀딩스",
+            "shares": 35,
+            "value_krw": 5190500,
+            "weight": 1.77,
+            "sector": "반도체장비",
+            "prev_shares": 35,
+            "prev_weight": 1.78,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "078600",
+            "name": "대주전자재료",
+            "shares": 49,
+            "value_krw": 5076400,
+            "weight": 1.73,
+            "sector": "2차전지",
+            "prev_shares": 49,
+            "prev_weight": 1.76,
+            "weight_chg": -0.03,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "0158S0",
+            "name": "엘리스",
+            "shares": 79,
+            "value_krw": 4716300,
+            "weight": 1.61,
+            "sector": "미분류",
+            "prev_shares": 79,
+            "prev_weight": 1.36,
+            "weight_chg": 0.25,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "095610",
+            "name": "테스",
+            "shares": 50,
+            "value_krw": 4550000,
+            "weight": 1.55,
+            "sector": "반도체장비",
+            "prev_shares": 50,
+            "prev_weight": 1.57,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "039030",
+            "name": "이오테크닉스",
+            "shares": 14,
+            "value_krw": 4501000,
+            "weight": 1.53,
+            "sector": "반도체장비",
+            "prev_shares": 14,
+            "prev_weight": 1.57,
+            "weight_chg": -0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "328130",
+            "name": "루닛",
+            "shares": 259,
+            "value_krw": 4454800,
+            "weight": 1.52,
+            "sector": "미분류",
+            "prev_shares": 259,
+            "prev_weight": 1.65,
+            "weight_chg": -0.13,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "240810",
+            "name": "원익IPS",
+            "shares": 54,
+            "value_krw": 3969000,
+            "weight": 1.35,
+            "sector": "반도체장비",
+            "prev_shares": 54,
+            "prev_weight": 1.37,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "095340",
+            "name": "ISC",
+            "shares": 29,
+            "value_krw": 3894700,
+            "weight": 1.33,
+            "sector": "반도체장비",
+            "prev_shares": 29,
+            "prev_weight": 1.37,
+            "weight_chg": -0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "030530",
+            "name": "원익홀딩스",
+            "shares": 116,
+            "value_krw": 3868600,
+            "weight": 1.32,
+            "sector": "반도체장비",
+            "prev_shares": 116,
+            "prev_weight": 1.31,
+            "weight_chg": 0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "319660",
+            "name": "피에스케이",
+            "shares": 44,
+            "value_krw": 3854400,
+            "weight": 1.31,
+            "sector": "반도체장비",
+            "prev_shares": 44,
+            "prev_weight": 1.32,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "119850",
+            "name": "지엔씨에너지",
+            "shares": 120,
+            "value_krw": 3822000,
+            "weight": 1.3,
+            "sector": "미분류",
+            "prev_shares": 120,
+            "prev_weight": 1.26,
+            "weight_chg": 0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "170920",
+            "name": "엘티씨",
+            "shares": 99,
+            "value_krw": 3742200,
+            "weight": 1.27,
+            "sector": "미분류",
+            "prev_shares": 99,
+            "prev_weight": 1.26,
+            "weight_chg": 0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "468530",
+            "name": "프로티나",
+            "shares": 50,
+            "value_krw": 3450000,
+            "weight": 1.17,
+            "sector": "바이오",
+            "prev_shares": 50,
+            "prev_weight": 1.19,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "403870",
+            "name": "HPSP",
+            "shares": 81,
+            "value_krw": 3377700,
+            "weight": 1.15,
+            "sector": "반도체장비",
+            "prev_shares": 81,
+            "prev_weight": 1.18,
+            "weight_chg": -0.03,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "252990",
+            "name": "샘씨엔에스",
+            "shares": 249,
+            "value_krw": 3204630,
+            "weight": 1.09,
+            "sector": "미분류",
+            "prev_shares": 249,
+            "prev_weight": 1.14,
+            "weight_chg": -0.05,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "327260",
+            "name": "RF머트리얼즈",
+            "shares": 99,
+            "value_krw": 3039300,
+            "weight": 1.03,
+            "sector": "미분류",
+            "prev_shares": 99,
+            "prev_weight": 1.07,
+            "weight_chg": -0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "456160",
+            "name": "지투지바이오",
+            "shares": 60,
+            "value_krw": 3030000,
+            "weight": 1.03,
+            "sector": "미분류",
+            "prev_shares": 60,
+            "prev_weight": 1.03,
+            "weight_chg": 0.0,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "131970",
+            "name": "두산테스나",
+            "shares": 39,
+            "value_krw": 2780700,
+            "weight": 0.95,
+            "sector": "반도체장비",
+            "prev_shares": 39,
+            "prev_weight": 0.96,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "347850",
+            "name": "디앤디파마텍",
+            "shares": 62,
+            "value_krw": 2628800,
+            "weight": 0.9,
+            "sector": "바이오",
+            "prev_shares": 62,
+            "prev_weight": 0.92,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "028300",
+            "name": "HLB",
+            "shares": 88,
+            "value_krw": 2626800,
+            "weight": 0.89,
+            "sector": "바이오",
+            "prev_shares": 88,
+            "prev_weight": 0.91,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "010170",
+            "name": "대한광통신",
+            "shares": 181,
+            "value_krw": 2561150,
+            "weight": 0.87,
+            "sector": "광통신",
+            "prev_shares": 181,
+            "prev_weight": 0.9,
+            "weight_chg": -0.03,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "491000",
+            "name": "리브스메드",
+            "shares": 50,
+            "value_krw": 2555000,
+            "weight": 0.87,
+            "sector": "바이오",
+            "prev_shares": 50,
+            "prev_weight": 0.89,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "347700",
+            "name": "스피어",
+            "shares": 99,
+            "value_krw": 2554200,
+            "weight": 0.87,
+            "sector": "바이오",
+            "prev_shares": 99,
+            "prev_weight": 0.85,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "425420",
+            "name": "티에프이",
+            "shares": 45,
+            "value_krw": 2551500,
+            "weight": 0.87,
+            "sector": "전자부품",
+            "prev_shares": 45,
+            "prev_weight": 0.9,
+            "weight_chg": -0.03,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "089890",
+            "name": "코세스",
+            "shares": 60,
+            "value_krw": 2346000,
+            "weight": 0.8,
+            "sector": "반도체장비",
+            "prev_shares": 60,
+            "prev_weight": 0.74,
+            "weight_chg": 0.06,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "141080",
+            "name": "리가켐바이오",
+            "shares": 35,
+            "value_krw": 2327500,
+            "weight": 0.79,
+            "sector": "바이오",
+            "prev_shares": 35,
+            "prev_weight": 0.83,
+            "weight_chg": -0.04,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "080220",
+            "name": "제주반도체",
+            "shares": 40,
+            "value_krw": 2292000,
+            "weight": 0.78,
+            "sector": "미분류",
+            "prev_shares": 40,
+            "prev_weight": 0.76,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "131290",
+            "name": "티에스이",
+            "shares": 13,
+            "value_krw": 2281500,
+            "weight": 0.78,
+            "sector": "미분류",
+            "prev_shares": 13,
+            "prev_weight": 0.76,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "064760",
+            "name": "티씨케이",
+            "shares": 12,
+            "value_krw": 2168400,
+            "weight": 0.74,
+            "sector": "미분류",
+            "prev_shares": 12,
+            "prev_weight": 0.76,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "058470",
+            "name": "리노공업",
+            "shares": 40,
+            "value_krw": 2128000,
+            "weight": 0.72,
+            "sector": "반도체장비",
+            "prev_shares": 40,
+            "prev_weight": 0.74,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "067310",
+            "name": "하나마이크론",
+            "shares": 83,
+            "value_krw": 2029350,
+            "weight": 0.69,
+            "sector": "미분류",
+            "prev_shares": 83,
+            "prev_weight": 0.7,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "171090",
+            "name": "선익시스템",
+            "shares": 25,
+            "value_krw": 2022500,
+            "weight": 0.69,
+            "sector": "반도체장비",
+            "prev_shares": 25,
+            "prev_weight": 0.71,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "089970",
+            "name": "브이엠",
+            "shares": 49,
+            "value_krw": 1908550,
+            "weight": 0.65,
+            "sector": "반도체장비",
+            "prev_shares": 49,
+            "prev_weight": 0.65,
+            "weight_chg": 0.0,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "084370",
+            "name": "유진테크",
+            "shares": 21,
+            "value_krw": 1696800,
+            "weight": 0.58,
+            "sector": "반도체장비",
+            "prev_shares": 21,
+            "prev_weight": 0.57,
+            "weight_chg": 0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "092870",
+            "name": "엑시콘",
+            "shares": 24,
+            "value_krw": 1476000,
+            "weight": 0.5,
+            "sector": "미분류",
+            "prev_shares": 24,
+            "prev_weight": 0.51,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "290650",
+            "name": "엘앤씨바이오",
+            "shares": 60,
+            "value_krw": 1401000,
+            "weight": 0.48,
+            "sector": "미분류",
+            "prev_shares": 60,
+            "prev_weight": 0.48,
+            "weight_chg": 0.0,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "161580",
+            "name": "필옵틱스",
+            "shares": 51,
+            "value_krw": 1326000,
+            "weight": 0.45,
+            "sector": "미분류",
+            "prev_shares": 51,
+            "prev_weight": 0.46,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "393890",
+            "name": "더블유씨피",
+            "shares": 150,
+            "value_krw": 1000500,
+            "weight": 0.34,
+            "sector": "미분류",
+            "prev_shares": 150,
+            "prev_weight": 0.34,
+            "weight_chg": 0.0,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          }
+        ],
+        "sectors": [
+          {
+            "sector": "미분류",
+            "weight": 27.08
+          },
+          {
+            "sector": "반도체장비",
+            "weight": 20.05
+          },
+          {
+            "sector": "바이오",
+            "weight": 11.28
+          },
+          {
+            "sector": "로봇",
+            "weight": 10.14
+          },
+          {
+            "sector": "반도체소재",
+            "weight": 9.56
+          },
+          {
+            "sector": "2차전지",
+            "weight": 8.35
+          },
+          {
+            "sector": "산업재",
+            "weight": 5.51
+          },
+          {
+            "sector": "전자부품",
+            "weight": 2.88
+          },
+          {
+            "sector": "반도체",
+            "weight": 2.39
+          },
+          {
+            "sector": "광통신",
+            "weight": 0.87
+          }
+        ],
+        "total_holdings": 58
       }
     ],
     "history": {
@@ -641014,6 +642673,11 @@
           "date": "2026-12-01",
           "weight": 3.9,
           "shares": 151
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.8,
+          "shares": 151
         }
       ],
       "196170": [
@@ -641796,6 +643460,11 @@
           "date": "2026-12-01",
           "weight": 3.98,
           "shares": 60
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.9,
+          "shares": 60
         }
       ],
       "247540": [
@@ -642577,6 +644246,11 @@
         {
           "date": "2026-12-01",
           "weight": 2.9,
+          "shares": 89
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.82,
           "shares": 89
         }
       ],
@@ -643977,6 +645651,11 @@
           "date": "2026-12-01",
           "weight": 1.57,
           "shares": 50
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.55,
+          "shares": 50
         }
       ],
       "490470": [
@@ -644950,6 +646629,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.9,
+          "shares": 181
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.87,
           "shares": 181
         }
       ],
@@ -647137,6 +648821,11 @@
           "date": "2026-12-01",
           "weight": 0.85,
           "shares": 99
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.87,
+          "shares": 99
         }
       ],
       "058470": [
@@ -647918,6 +649607,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.74,
+          "shares": 40
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.72,
           "shares": 40
         }
       ],
@@ -648701,6 +650395,11 @@
           "date": "2026-12-01",
           "weight": 0.89,
           "shares": 50
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.87,
+          "shares": 50
         }
       ],
       "126340": [
@@ -649027,6 +650726,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.63,
+          "shares": 50
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.01,
           "shares": 50
         }
       ],
@@ -650784,6 +652488,11 @@
           "date": "2026-12-01",
           "weight": 1.37,
           "shares": 29
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.33,
+          "shares": 29
         }
       ],
       "226950": [
@@ -651565,6 +653274,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.94,
+          "shares": 50
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.89,
           "shares": 50
         }
       ],
@@ -652348,6 +654062,11 @@
           "date": "2026-12-01",
           "weight": 0.91,
           "shares": 88
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.89,
+          "shares": 88
         }
       ],
       "218410": [
@@ -652899,6 +654618,11 @@
         {
           "date": "2026-12-01",
           "weight": 2.46,
+          "shares": 99
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.39,
           "shares": 99
         }
       ],
@@ -654309,6 +656033,11 @@
           "date": "2026-12-01",
           "weight": 2.15,
           "shares": 100
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.12,
+          "shares": 100
         }
       ],
       "039030": [
@@ -654700,6 +656429,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.57,
+          "shares": 14
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.53,
           "shares": 14
         }
       ],
@@ -655483,6 +657217,11 @@
           "date": "2026-12-01",
           "weight": 0.83,
           "shares": 35
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.79,
+          "shares": 35
         }
       ],
       "263750": [
@@ -656246,6 +657985,11 @@
         {
           "date": "2026-12-01",
           "weight": 4.49,
+          "shares": 43
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 4.38,
           "shares": 43
         }
       ],
@@ -657046,6 +658790,11 @@
           "date": "2026-12-01",
           "weight": 1.18,
           "shares": 81
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.15,
+          "shares": 81
         }
       ],
       "084370": [
@@ -657642,6 +659391,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.57,
+          "shares": 21
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.58,
           "shares": 21
         }
       ],
@@ -658339,6 +660093,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.92,
+          "shares": 62
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.9,
           "shares": 62
         }
       ],
@@ -659121,6 +660880,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.37,
+          "shares": 54
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.35,
           "shares": 54
         }
       ],
@@ -659976,6 +661740,11 @@
           "date": "2026-12-01",
           "weight": 5.69,
           "shares": 29
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 5.76,
+          "shares": 29
         }
       ],
       "078600": [
@@ -660757,6 +662526,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.76,
+          "shares": 49
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.73,
           "shares": 49
         }
       ],
@@ -661701,6 +663475,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.96,
+          "shares": 39
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.95,
           "shares": 39
         }
       ],
@@ -664533,6 +666312,11 @@
           "date": "2026-12-01",
           "weight": 2.28,
           "shares": 40
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.23,
+          "shares": 40
         }
       ],
       "319660": [
@@ -665260,6 +667044,11 @@
           "date": "2026-12-01",
           "weight": 1.32,
           "shares": 44
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.31,
+          "shares": 44
         }
       ],
       "032820": [
@@ -665468,6 +667257,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.31,
+          "shares": 116
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.32,
           "shares": 116
         }
       ],
@@ -666187,6 +667981,11 @@
         {
           "date": "2026-12-01",
           "weight": 2.69,
+          "shares": 80
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.73,
           "shares": 80
         }
       ],
@@ -666954,6 +668753,11 @@
         {
           "date": "2026-12-01",
           "weight": 4.35,
+          "shares": 114
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 4.41,
           "shares": 114
         }
       ],
@@ -667739,6 +669543,11 @@
           "date": "2026-12-01",
           "weight": 3.29,
           "shares": 229
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.37,
+          "shares": 229
         }
       ],
       "031980": [
@@ -668515,6 +670324,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.78,
+          "shares": 35
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.77,
           "shares": 35
         }
       ],
@@ -670537,6 +672351,11 @@
         {
           "date": "2026-12-01",
           "weight": 2.43,
+          "shares": 399
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.64,
           "shares": 399
         }
       ],
@@ -673271,6 +675090,11 @@
           "date": "2026-12-01",
           "weight": 0.34,
           "shares": 150
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.34,
+          "shares": 150
         }
       ],
       "228670": [
@@ -674090,6 +675914,11 @@
           "date": "2026-12-01",
           "weight": 2.51,
           "shares": 89
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.51,
+          "shares": 89
         }
       ],
       "161580": [
@@ -674857,6 +676686,11 @@
           "date": "2026-12-01",
           "weight": 0.46,
           "shares": 51
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.45,
+          "shares": 51
         }
       ],
       "327260": [
@@ -675598,6 +677432,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.07,
+          "shares": 99
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.03,
           "shares": 99
         }
       ],
@@ -676532,6 +678371,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.71,
+          "shares": 25
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.69,
           "shares": 25
         }
       ],
@@ -679167,6 +681011,11 @@
         {
           "date": "2026-12-01",
           "weight": 2.81,
+          "shares": 200
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.01,
           "shares": 200
         }
       ],
@@ -682406,6 +684255,11 @@
           "date": "2026-12-01",
           "weight": 0.76,
           "shares": 40
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.78,
+          "shares": 40
         }
       ],
       "067310": [
@@ -682998,6 +684852,11 @@
           "date": "2026-12-01",
           "weight": 0.7,
           "shares": 83
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.69,
+          "shares": 83
         }
       ],
       "089970": [
@@ -683583,6 +685442,11 @@
         },
         {
           "date": "2026-12-01",
+          "weight": 0.65,
+          "shares": 49
+        },
+        {
+          "date": "2026-12-02",
           "weight": 0.65,
           "shares": 49
         }
@@ -684439,6 +686303,11 @@
           "date": "2026-12-01",
           "weight": 0.48,
           "shares": 60
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.48,
+          "shares": 60
         }
       ],
       "119850": [
@@ -684891,6 +686760,11 @@
           "date": "2026-12-01",
           "weight": 1.26,
           "shares": 120
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.3,
+          "shares": 120
         }
       ],
       "131290": [
@@ -685252,6 +687126,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.76,
+          "shares": 13
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.78,
           "shares": 13
         }
       ],
@@ -685940,6 +687819,11 @@
           "date": "2026-12-01",
           "weight": 1.36,
           "shares": 79
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.61,
+          "shares": 79
         }
       ],
       "170920": [
@@ -686082,6 +687966,11 @@
           "date": "2026-12-01",
           "weight": 1.26,
           "shares": 99
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.27,
+          "shares": 99
         }
       ],
       "089890": [
@@ -686218,6 +688107,11 @@
         {
           "date": "2026-12-01",
           "weight": 0.74,
+          "shares": 60
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.8,
           "shares": 60
         }
       ],
@@ -686440,6 +688334,11 @@
           "date": "2026-12-01",
           "weight": 1.83,
           "shares": 150
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.79,
+          "shares": 150
         }
       ],
       "437730": [
@@ -686567,6 +688466,11 @@
           "date": "2026-12-01",
           "weight": 2.83,
           "shares": 120
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 2.78,
+          "shares": 120
         }
       ],
       "425420": [
@@ -686684,6 +688588,11 @@
           "date": "2026-12-01",
           "weight": 0.9,
           "shares": 45
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.87,
+          "shares": 45
         }
       ],
       "252990": [
@@ -686795,6 +688704,11 @@
         {
           "date": "2026-12-01",
           "weight": 1.14,
+          "shares": 249
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.09,
           "shares": 249
         }
       ],
@@ -686908,6 +688822,11 @@
           "date": "2026-12-01",
           "weight": 0.51,
           "shares": 24
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.5,
+          "shares": 24
         }
       ],
       "053800": [
@@ -687004,6 +688923,11 @@
         {
           "date": "2026-12-01",
           "weight": 3.42,
+          "shares": 56
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 3.52,
           "shares": 56
         }
       ],
@@ -687102,6 +689026,11 @@
           "date": "2026-12-01",
           "weight": 1.65,
           "shares": 259
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.52,
+          "shares": 259
         }
       ],
       "064760": [
@@ -687189,6 +689118,11 @@
           "date": "2026-12-01",
           "weight": 0.76,
           "shares": 12
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 0.74,
+          "shares": 12
         }
       ],
       "166090": [
@@ -687256,6 +689190,11 @@
           "date": "2026-12-01",
           "weight": 1.86,
           "shares": 119
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.78,
+          "shares": 119
         }
       ],
       "309710": [
@@ -687280,11 +689219,21 @@
           "date": "2026-12-01",
           "weight": 1.19,
           "shares": 50
+        },
+        {
+          "date": "2026-12-02",
+          "weight": 1.17,
+          "shares": 50
         }
       ],
       "456160": [
         {
           "date": "2026-12-01",
+          "weight": 1.03,
+          "shares": 60
+        },
+        {
+          "date": "2026-12-02",
           "weight": 1.03,
           "shares": 60
         }
@@ -786428,6 +788377,592 @@
           }
         ],
         "total_holdings": 39
+      },
+      {
+        "date": "2026-12-01",
+        "etf": "ARKK",
+        "code": "ARKK",
+        "nav": null,
+        "aum_billion": null,
+        "holdings": [
+          {
+            "ticker": "TSLA",
+            "name": "TESLA INC",
+            "shares": 1831970,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 13.17,
+            "sector": "빅테크",
+            "prev_shares": 1861610,
+            "prev_weight": 13.14,
+            "weight_chg": 0.03,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SPCX",
+            "name": "SPACE EXPLORATION TECHN-CL A",
+            "shares": 3821514,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 9.16,
+            "sector": "미분류",
+            "prev_shares": 3883368,
+            "prev_weight": 9.15,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TEM",
+            "name": "TEMPUS AI INC-CL A",
+            "shares": 4975386,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 5.18,
+            "sector": "미분류",
+            "prev_shares": 5055908,
+            "prev_weight": 4.99,
+            "weight_chg": 0.19,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CRCL",
+            "name": "CIRCLE INTERNET GROUP INC",
+            "shares": 4167536,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.5,
+            "sector": "크립토",
+            "prev_shares": 4234980,
+            "prev_weight": 3.68,
+            "weight_chg": -0.18,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TWST",
+            "name": "TWIST BIOSCIENCE CORP",
+            "shares": 1729884,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.5,
+            "sector": "미분류",
+            "prev_shares": 1757886,
+            "prev_weight": 3.41,
+            "weight_chg": 0.09,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SHOP",
+            "name": "SHOPIFY INC - CLASS A",
+            "shares": 1349087,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.21,
+            "sector": "미분류",
+            "prev_shares": 1370927,
+            "prev_weight": 3.43,
+            "weight_chg": -0.22,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "COIN",
+            "name": "COINBASE GLOBAL INC -CLASS A",
+            "shares": 1759505,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.18,
+            "sector": "크립토",
+            "prev_shares": 1787975,
+            "prev_weight": 3.38,
+            "weight_chg": -0.2,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "XYZ",
+            "name": "BLOCK INC",
+            "shares": 2081149,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.79,
+            "sector": "미분류",
+            "prev_shares": 2114819,
+            "prev_weight": 2.9,
+            "weight_chg": -0.11,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "PLTR",
+            "name": "PALANTIR TECHNOLOGIES INC-A",
+            "shares": 907534,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.66,
+            "sector": "소프트웨어",
+            "prev_shares": 922224,
+            "prev_weight": 2.8,
+            "weight_chg": -0.14,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "HOOD",
+            "name": "ROBINHOOD MARKETS INC - A",
+            "shares": 2151143,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.59,
+            "sector": "크립토",
+            "prev_shares": 2185957,
+            "prev_weight": 2.62,
+            "weight_chg": -0.03,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AMZN",
+            "name": "AMAZON.COM INC",
+            "shares": 568643,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.56,
+            "sector": "빅테크",
+            "prev_shares": 577847,
+            "prev_weight": 2.59,
+            "weight_chg": -0.03,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TXG",
+            "name": "10X GENOMICS INC-CLASS A",
+            "shares": 2428596,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.46,
+            "sector": "미분류",
+            "prev_shares": 2467908,
+            "prev_weight": 2.46,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CRSP",
+            "name": "CRISPR THERAPEUTICS AG",
+            "shares": 3263252,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.46,
+            "sector": "미분류",
+            "prev_shares": 3305902,
+            "prev_weight": 2.47,
+            "weight_chg": -0.01,
+            "shares_chg_pct": -1.29,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NTLA",
+            "name": "INTELLIA THERAPEUTICS INC",
+            "shares": 13503923,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.46,
+            "sector": "미분류",
+            "prev_shares": 13756793,
+            "prev_weight": 2.51,
+            "weight_chg": -0.05,
+            "shares_chg_pct": -1.84,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NVDA",
+            "name": "NVIDIA CORP",
+            "shares": 928725,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.46,
+            "sector": "반도체",
+            "prev_shares": 943753,
+            "prev_weight": 2.51,
+            "weight_chg": -0.05,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CRWV",
+            "name": "COREWEAVE INC-CL A",
+            "shares": 2934231,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.45,
+            "sector": "AI/클라우드",
+            "prev_shares": 2981733,
+            "prev_weight": 2.32,
+            "weight_chg": 0.13,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CBRS",
+            "name": "CEREBRAS SYSTEMS INC - A",
+            "shares": 1362091,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.36,
+            "sector": "미분류",
+            "prev_shares": 1384139,
+            "prev_weight": 2.3,
+            "weight_chg": 0.06,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "META",
+            "name": "META PLATFORMS INC-CLASS A",
+            "shares": 207163,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.28,
+            "sector": "빅테크",
+            "prev_shares": 210491,
+            "prev_weight": 2.34,
+            "weight_chg": -0.06,
+            "shares_chg_pct": -1.58,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AMD",
+            "name": "ADVANCED MICRO DEVICES",
+            "shares": 292570,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.18,
+            "sector": "반도체",
+            "prev_shares": 297302,
+            "prev_weight": 2.23,
+            "weight_chg": -0.05,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BEAM",
+            "name": "BEAM THERAPEUTICS INC",
+            "shares": 3821955,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.7,
+            "sector": "미분류",
+            "prev_shares": 3832913,
+            "prev_weight": 1.63,
+            "weight_chg": 0.07,
+            "shares_chg_pct": -0.29,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "RKLB",
+            "name": "ROCKET LAB CORP",
+            "shares": 1761795,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.66,
+            "sector": "우주/방산",
+            "prev_shares": 1790317,
+            "prev_weight": 1.61,
+            "weight_chg": 0.05,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NET",
+            "name": "CLOUDFLARE INC - CLASS A",
+            "shares": 248976,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.44,
+            "sector": "미분류",
+            "prev_shares": 253006,
+            "prev_weight": 1.33,
+            "weight_chg": 0.11,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "GOOG",
+            "name": "ALPHABET INC-CL C",
+            "shares": 258164,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.31,
+            "sector": "미분류",
+            "prev_shares": 262324,
+            "prev_weight": 1.26,
+            "weight_chg": 0.05,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BMNR",
+            "name": "BITMINE IMMERSION TECHNOLOGI",
+            "shares": 5357331,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.25,
+            "sector": "미분류",
+            "prev_shares": 5444041,
+            "prev_weight": 1.33,
+            "weight_chg": -0.08,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NTRA",
+            "name": "NATERA INC",
+            "shares": 219067,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.22,
+            "sector": "미분류",
+            "prev_shares": 222603,
+            "prev_weight": 1.19,
+            "weight_chg": 0.03,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ARKY",
+            "name": "ARK ACTIVE AUTOCALL INC ETF",
+            "shares": 3742340,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.18,
+            "sector": "미분류",
+            "prev_shares": 3812420,
+            "prev_weight": 1.2,
+            "weight_chg": -0.02,
+            "shares_chg_pct": -1.84,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BLSH",
+            "name": "BULLISH",
+            "shares": 3623343,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.18,
+            "sector": "미분류",
+            "prev_shares": 3681999,
+            "prev_weight": 1.29,
+            "weight_chg": -0.11,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BWXT",
+            "name": "BWX TECHNOLOGIES INC",
+            "shares": 519013,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.08,
+            "sector": "미분류",
+            "prev_shares": 527411,
+            "prev_weight": 1.08,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "KTOS",
+            "name": "KRATOS DEFENSE & SECURITY",
+            "shares": 1977403,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.06,
+            "sector": "미분류",
+            "prev_shares": 2009409,
+            "prev_weight": 1.08,
+            "weight_chg": -0.02,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "WGS",
+            "name": "GENEDX HOLDINGS CORP",
+            "shares": 1119851,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.05,
+            "sector": "미분류",
+            "prev_shares": 1137973,
+            "prev_weight": 0.99,
+            "weight_chg": 0.06,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ACHR",
+            "name": "ARCHER AVIATION INC-A",
+            "shares": 17884437,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.04,
+            "sector": "미분류",
+            "prev_shares": 18173947,
+            "prev_weight": 1.03,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TSM",
+            "name": "TAIWAN SEMICONDUCTOR-SP ADR",
+            "shares": 159306,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.01,
+            "sector": "반도체",
+            "prev_shares": 161880,
+            "prev_weight": 1.01,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "RXRX",
+            "name": "RECURSION PHARMACEUTICALS-A",
+            "shares": 18526178,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.98,
+            "sector": "미분류",
+            "prev_shares": 18807842,
+            "prev_weight": 0.9,
+            "weight_chg": 0.08,
+            "shares_chg_pct": -1.5,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "VCYT",
+            "name": "VERACYTE INC",
+            "shares": 1950791,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.93,
+            "sector": "미분류",
+            "prev_shares": 1982355,
+            "prev_weight": 0.91,
+            "weight_chg": 0.02,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "XE",
+            "name": "X-ENERGY INC",
+            "shares": 5039849,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.76,
+            "sector": "미분류",
+            "prev_shares": 5121437,
+            "prev_weight": 0.75,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SOFI",
+            "name": "SOFI TECHNOLOGIES INC",
+            "shares": 2668826,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.63,
+            "sector": "미분류",
+            "prev_shares": 2712012,
+            "prev_weight": 0.64,
+            "weight_chg": -0.01,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "PACB",
+            "name": "PACIFIC BIOSCIENCES OF CALIF",
+            "shares": 7889736,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.23,
+            "sector": "미분류",
+            "prev_shares": 8017448,
+            "prev_weight": 0.22,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CERS",
+            "name": "CERUS CORP",
+            "shares": 4813267,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.18,
+            "sector": "미분류",
+            "prev_shares": 4891189,
+            "prev_weight": 0.18,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -1.59,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ILMN",
+            "name": "ILLUMINA INC",
+            "shares": 21985,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.08,
+            "sector": "미분류",
+            "prev_shares": 41042,
+            "prev_weight": 0.15,
+            "weight_chg": -0.07,
+            "shares_chg_pct": -46.43,
+            "signal": "sell"
+          }
+        ],
+        "sectors": [
+          {
+            "sector": "미분류",
+            "weight": 50.88
+          },
+          {
+            "sector": "빅테크",
+            "weight": 18.01
+          },
+          {
+            "sector": "크립토",
+            "weight": 9.27
+          },
+          {
+            "sector": "반도체",
+            "weight": 5.65
+          },
+          {
+            "sector": "소프트웨어",
+            "weight": 2.66
+          },
+          {
+            "sector": "AI/클라우드",
+            "weight": 2.45
+          },
+          {
+            "sector": "우주/방산",
+            "weight": 1.66
+          }
+        ],
+        "total_holdings": 39
       }
     ],
     "history": {
@@ -787211,6 +789746,11 @@
           "date": "2026-11-30",
           "weight": 13.14,
           "shares": 1861610
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 13.17,
+          "shares": 1831970
         }
       ],
       "CRSP": [
@@ -787993,6 +790533,11 @@
           "date": "2026-11-30",
           "weight": 2.47,
           "shares": 3305902
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.46,
+          "shares": 3263252
         }
       ],
       "TEM": [
@@ -788775,6 +791320,11 @@
           "date": "2026-11-30",
           "weight": 4.99,
           "shares": 5055908
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 5.18,
+          "shares": 4975386
         }
       ],
       "HOOD": [
@@ -789557,6 +792107,11 @@
           "date": "2026-11-30",
           "weight": 2.62,
           "shares": 2185957
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.59,
+          "shares": 2151143
         }
       ],
       "SHOP": [
@@ -790339,6 +792894,11 @@
           "date": "2026-11-30",
           "weight": 3.43,
           "shares": 1370927
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.21,
+          "shares": 1349087
         }
       ],
       "CRCL": [
@@ -791121,6 +793681,11 @@
           "date": "2026-11-30",
           "weight": 3.68,
           "shares": 4234980
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.5,
+          "shares": 4167536
         }
       ],
       "COIN": [
@@ -791903,6 +794468,11 @@
           "date": "2026-11-30",
           "weight": 3.38,
           "shares": 1787975
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.18,
+          "shares": 1759505
         }
       ],
       "AMD": [
@@ -792685,6 +795255,11 @@
           "date": "2026-11-30",
           "weight": 2.23,
           "shares": 297302
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.18,
+          "shares": 292570
         }
       ],
       "ROKU": [
@@ -793734,6 +796309,11 @@
           "date": "2026-11-30",
           "weight": 1.63,
           "shares": 3832913
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.7,
+          "shares": 3821955
         }
       ],
       "RBLX": [
@@ -794968,6 +797548,11 @@
           "date": "2026-11-30",
           "weight": 2.8,
           "shares": 922224
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.66,
+          "shares": 907534
         }
       ],
       "TWST": [
@@ -795750,6 +798335,11 @@
           "date": "2026-11-30",
           "weight": 3.41,
           "shares": 1757886
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.5,
+          "shares": 1729884
         }
       ],
       "CRWV": [
@@ -796532,6 +799122,11 @@
           "date": "2026-11-30",
           "weight": 2.32,
           "shares": 2981733
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.45,
+          "shares": 2934231
         }
       ],
       "TXG": [
@@ -797314,6 +799909,11 @@
           "date": "2026-11-30",
           "weight": 2.46,
           "shares": 2467908
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.46,
+          "shares": 2428596
         }
       ],
       "BLSH": [
@@ -798096,6 +800696,11 @@
           "date": "2026-11-30",
           "weight": 1.29,
           "shares": 3681999
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.18,
+          "shares": 3623343
         }
       ],
       "AMZN": [
@@ -798878,6 +801483,11 @@
           "date": "2026-11-30",
           "weight": 2.59,
           "shares": 577847
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.56,
+          "shares": 568643
         }
       ],
       "BMNR": [
@@ -799660,6 +802270,11 @@
           "date": "2026-11-30",
           "weight": 1.33,
           "shares": 5444041
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.25,
+          "shares": 5357331
         }
       ],
       "NTLA": [
@@ -800442,6 +803057,11 @@
           "date": "2026-11-30",
           "weight": 2.51,
           "shares": 13756793
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.46,
+          "shares": 13503923
         }
       ],
       "TER": [
@@ -801941,6 +804561,11 @@
           "date": "2026-11-30",
           "weight": 1.03,
           "shares": 18173947
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.04,
+          "shares": 17884437
         }
       ],
       "XYZ": [
@@ -802723,6 +805348,11 @@
           "date": "2026-11-30",
           "weight": 2.9,
           "shares": 2114819
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.79,
+          "shares": 2081149
         }
       ],
       "TSM": [
@@ -803505,6 +806135,11 @@
           "date": "2026-11-30",
           "weight": 1.01,
           "shares": 161880
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.01,
+          "shares": 159306
         }
       ],
       "RXRX": [
@@ -804287,6 +806922,11 @@
           "date": "2026-11-30",
           "weight": 0.9,
           "shares": 18807842
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.98,
+          "shares": 18526178
         }
       ],
       "ILMN": [
@@ -805069,6 +807709,11 @@
           "date": "2026-11-30",
           "weight": 0.15,
           "shares": 41042
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.08,
+          "shares": 21985
         }
       ],
       "DE": [
@@ -806258,6 +808903,11 @@
           "date": "2026-11-30",
           "weight": 2.51,
           "shares": 943753
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.46,
+          "shares": 928725
         }
       ],
       "NTRA": [
@@ -807040,6 +809690,11 @@
           "date": "2026-11-30",
           "weight": 1.19,
           "shares": 222603
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.22,
+          "shares": 219067
         }
       ],
       "AVGO": [
@@ -808529,6 +811184,11 @@
           "date": "2026-11-30",
           "weight": 1.08,
           "shares": 527411
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.08,
+          "shares": 519013
         }
       ],
       "BIDU": [
@@ -809760,6 +812420,11 @@
           "date": "2026-11-30",
           "weight": 1.08,
           "shares": 2009409
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.06,
+          "shares": 1977403
         }
       ],
       "VCYT": [
@@ -810542,6 +813207,11 @@
           "date": "2026-11-30",
           "weight": 0.91,
           "shares": 1982355
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.93,
+          "shares": 1950791
         }
       ],
       "GOOG": [
@@ -811324,6 +813994,11 @@
           "date": "2026-11-30",
           "weight": 1.26,
           "shares": 262324
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.31,
+          "shares": 258164
         }
       ],
       "WGS": [
@@ -812106,6 +814781,11 @@
           "date": "2026-11-30",
           "weight": 0.99,
           "shares": 1137973
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.05,
+          "shares": 1119851
         }
       ],
       "SOFI": [
@@ -812888,6 +815568,11 @@
           "date": "2026-11-30",
           "weight": 0.64,
           "shares": 2712012
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.63,
+          "shares": 2668826
         }
       ],
       "PACB": [
@@ -813670,6 +816355,11 @@
           "date": "2026-11-30",
           "weight": 0.22,
           "shares": 8017448
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.23,
+          "shares": 7889736
         }
       ],
       "META": [
@@ -814452,6 +817142,11 @@
           "date": "2026-11-30",
           "weight": 2.34,
           "shares": 210491
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.28,
+          "shares": 207163
         }
       ],
       "CERS": [
@@ -815234,6 +817929,11 @@
           "date": "2026-11-30",
           "weight": 0.18,
           "shares": 4891189
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.18,
+          "shares": 4813267
         }
       ],
       "SLMT": [
@@ -816073,6 +818773,11 @@
           "date": "2026-11-30",
           "weight": 0.75,
           "shares": 5121437
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.76,
+          "shares": 5039849
         }
       ],
       "CBRS": [
@@ -816750,6 +819455,11 @@
           "date": "2026-11-30",
           "weight": 2.3,
           "shares": 1384139
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.36,
+          "shares": 1362091
         }
       ],
       "FIG": [
@@ -817886,6 +820596,11 @@
           "date": "2026-11-30",
           "weight": 9.15,
           "shares": 3883368
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 9.16,
+          "shares": 3821514
         }
       ],
       "LLY": [
@@ -818952,6 +821667,11 @@
           "date": "2026-11-30",
           "weight": 1.33,
           "shares": 253006
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.44,
+          "shares": 248976
         }
       ],
       "RKLB UQ": [
@@ -819591,6 +822311,11 @@
           "date": "2026-11-30",
           "weight": 1.2,
           "shares": 3812420
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.18,
+          "shares": 3742340
         }
       ],
       "RKLB": [
@@ -819698,6 +822423,11 @@
           "date": "2026-11-30",
           "weight": 1.61,
           "shares": 1790317
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.66,
+          "shares": 1761795
         }
       ]
     }
@@ -906111,6 +908841,528 @@
           }
         ],
         "total_holdings": 35
+      },
+      {
+        "date": "2026-12-01",
+        "etf": "ARKQ",
+        "code": "ARKQ",
+        "nav": null,
+        "aum_billion": null,
+        "holdings": [
+          {
+            "ticker": "TSLA",
+            "name": "TESLA INC",
+            "shares": 549540,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 14.43,
+            "sector": "빅테크",
+            "prev_shares": 551341,
+            "prev_weight": 14.38,
+            "weight_chg": 0.05,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SPCX",
+            "name": "SPACE EXPLORATION TECHN-CL A",
+            "shares": 1170810,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 10.25,
+            "sector": "미분류",
+            "prev_shares": 1174648,
+            "prev_weight": 10.23,
+            "weight_chg": 0.02,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "KTOS",
+            "name": "KRATOS DEFENSE & SECURITY",
+            "shares": 2453306,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 4.78,
+            "sector": "미분류",
+            "prev_shares": 2461349,
+            "prev_weight": 4.88,
+            "weight_chg": -0.1,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NVDA",
+            "name": "NVIDIA CORP",
+            "shares": 480029,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 4.65,
+            "sector": "반도체",
+            "prev_shares": 481602,
+            "prev_weight": 4.72,
+            "weight_chg": -0.07,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "RKLB",
+            "name": "ROCKET LAB CORP",
+            "shares": 1285023,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 4.43,
+            "sector": "우주/방산",
+            "prev_shares": 1289236,
+            "prev_weight": 4.28,
+            "weight_chg": 0.15,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "GOOG",
+            "name": "ALPHABET INC-CL C",
+            "shares": 226826,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 4.2,
+            "sector": "미분류",
+            "prev_shares": 227569,
+            "prev_weight": 4.04,
+            "weight_chg": 0.16,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AMZN",
+            "name": "AMAZON.COM INC",
+            "shares": 238646,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.92,
+            "sector": "빅테크",
+            "prev_shares": 239428,
+            "prev_weight": 3.97,
+            "weight_chg": -0.05,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "PLTR",
+            "name": "PALANTIR TECHNOLOGIES INC-A",
+            "shares": 355234,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.8,
+            "sector": "소프트웨어",
+            "prev_shares": 356398,
+            "prev_weight": 4.0,
+            "weight_chg": -0.2,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "LHX",
+            "name": "L3HARRIS TECHNOLOGIES INC",
+            "shares": 210786,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.58,
+            "sector": "미분류",
+            "prev_shares": 211477,
+            "prev_weight": 3.67,
+            "weight_chg": -0.09,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TER",
+            "name": "TERADYNE INC",
+            "shares": 227339,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.41,
+            "sector": "반도체",
+            "prev_shares": 228084,
+            "prev_weight": 3.31,
+            "weight_chg": 0.1,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AVAV",
+            "name": "AEROVIRONMENT INC",
+            "shares": 465397,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.96,
+            "sector": "미분류",
+            "prev_shares": 466922,
+            "prev_weight": 2.92,
+            "weight_chg": 0.04,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TSM",
+            "name": "TAIWAN SEMICONDUCTOR-SP ADR",
+            "shares": 119392,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.77,
+            "sector": "반도체",
+            "prev_shares": 119783,
+            "prev_weight": 2.76,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ACHR",
+            "name": "ARCHER AVIATION INC-A",
+            "shares": 12673831,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.68,
+            "sector": "미분류",
+            "prev_shares": 12715384,
+            "prev_weight": 2.67,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "DE",
+            "name": "DEERE & CO",
+            "shares": 62578,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.62,
+            "sector": "미분류",
+            "prev_shares": 62783,
+            "prev_weight": 2.68,
+            "weight_chg": -0.06,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AMD",
+            "name": "ADVANCED MICRO DEVICES",
+            "shares": 89367,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.43,
+            "sector": "반도체",
+            "prev_shares": 89660,
+            "prev_weight": 2.48,
+            "weight_chg": -0.05,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TRMB",
+            "name": "TRIMBLE INC",
+            "shares": 651435,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.27,
+            "sector": "미분류",
+            "prev_shares": 653570,
+            "prev_weight": 2.38,
+            "weight_chg": -0.11,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "LUNR",
+            "name": "INTUITIVE MACHINES INC",
+            "shares": 3143803,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.19,
+            "sector": "미분류",
+            "prev_shares": 3154110,
+            "prev_weight": 2.06,
+            "weight_chg": 0.13,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SYM UQ",
+            "name": "SYMBOTIC INC",
+            "shares": 848713,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.15,
+            "sector": "미분류",
+            "prev_shares": 851495,
+            "prev_weight": 2.15,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ISRG",
+            "name": "INTUITIVE SURGICAL INC",
+            "shares": 70458,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.92,
+            "sector": "미분류",
+            "prev_shares": 70689,
+            "prev_weight": 1.98,
+            "weight_chg": -0.06,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "KMTUY",
+            "name": "KOMATSU LTD -SPONS ADR",
+            "shares": 763357,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.8,
+            "sector": "미분류",
+            "prev_shares": 765859,
+            "prev_weight": 1.85,
+            "weight_chg": -0.05,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AVGO",
+            "name": "BROADCOM INC",
+            "shares": 85161,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.75,
+            "sector": "반도체",
+            "prev_shares": 85440,
+            "prev_weight": 1.74,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "DASH",
+            "name": "DOORDASH INC - A",
+            "shares": 144830,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.55,
+            "sector": "미분류",
+            "prev_shares": 145304,
+            "prev_weight": 1.59,
+            "weight_chg": -0.04,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BWXT",
+            "name": "BWX TECHNOLOGIES INC",
+            "shares": 196973,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.5,
+            "sector": "미분류",
+            "prev_shares": 197618,
+            "prev_weight": 1.5,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "AUR",
+            "name": "AURORA INNOVATION INC",
+            "shares": 5456724,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.44,
+            "sector": "미분류",
+            "prev_shares": 5474614,
+            "prev_weight": 1.43,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CCJ",
+            "name": "CAMECO CORP",
+            "shares": 333417,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.39,
+            "sector": "미분류",
+            "prev_shares": 334510,
+            "prev_weight": 1.39,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "JOBY",
+            "name": "JOBY AVIATION INC",
+            "shares": 5452941,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.39,
+            "sector": "미분류",
+            "prev_shares": 5470819,
+            "prev_weight": 1.44,
+            "weight_chg": -0.05,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CAT",
+            "name": "CATERPILLAR INC",
+            "shares": 31315,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.14,
+            "sector": "미분류",
+            "prev_shares": 31417,
+            "prev_weight": 1.15,
+            "weight_chg": -0.01,
+            "shares_chg_pct": -0.32,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ESLT",
+            "name": "ELBIT SYSTEMS LTD",
+            "shares": 21856,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.97,
+            "sector": "미분류",
+            "prev_shares": 21927,
+            "prev_weight": 0.98,
+            "weight_chg": -0.01,
+            "shares_chg_pct": -0.32,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "XE",
+            "name": "X-ENERGY INC",
+            "shares": 1698875,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.93,
+            "sector": "미분류",
+            "prev_shares": 1704445,
+            "prev_weight": 0.92,
+            "weight_chg": 0.01,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "OKLO",
+            "name": "OKLO INC",
+            "shares": 620568,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.85,
+            "sector": "미분류",
+            "prev_shares": 622602,
+            "prev_weight": 0.85,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SNPS",
+            "name": "SYNOPSYS INC",
+            "shares": 30388,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.82,
+            "sector": "미분류",
+            "prev_shares": 30487,
+            "prev_weight": 0.83,
+            "weight_chg": -0.01,
+            "shares_chg_pct": -0.32,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "WRD",
+            "name": "WERIDE INC-ADR",
+            "shares": 3872824,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.8,
+            "sector": "미분류",
+            "prev_shares": 3885521,
+            "prev_weight": 0.8,
+            "weight_chg": 0.0,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BIDU",
+            "name": "BAIDU INC - SPON ADR",
+            "shares": 191380,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.78,
+            "sector": "미분류",
+            "prev_shares": 192007,
+            "prev_weight": 0.79,
+            "weight_chg": -0.01,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "KDK",
+            "name": "KODIAK AI INC",
+            "shares": 8402288,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.78,
+            "sector": "미분류",
+            "prev_shares": 8429836,
+            "prev_weight": 0.7,
+            "weight_chg": 0.08,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "PONY",
+            "name": "PONY AI INC",
+            "shares": 3036841,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.65,
+            "sector": "미분류",
+            "prev_shares": 3046797,
+            "prev_weight": 0.69,
+            "weight_chg": -0.04,
+            "shares_chg_pct": -0.33,
+            "signal": "price_effect"
+          }
+        ],
+        "sectors": [
+          {
+            "sector": "미분류",
+            "weight": 56.39
+          },
+          {
+            "sector": "빅테크",
+            "weight": 18.35
+          },
+          {
+            "sector": "반도체",
+            "weight": 15.01
+          },
+          {
+            "sector": "우주/방산",
+            "weight": 4.43
+          },
+          {
+            "sector": "소프트웨어",
+            "weight": 3.8
+          }
+        ],
+        "total_holdings": 35
       }
     ],
     "history": {
@@ -906889,6 +910141,11 @@
           "date": "2026-11-30",
           "weight": 14.38,
           "shares": 551341
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 14.43,
+          "shares": 549540
         }
       ],
       "TER": [
@@ -907666,6 +910923,11 @@
           "date": "2026-11-30",
           "weight": 3.31,
           "shares": 228084
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.41,
+          "shares": 227339
         }
       ],
       "KTOS": [
@@ -908443,6 +911705,11 @@
           "date": "2026-11-30",
           "weight": 4.88,
           "shares": 2461349
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 4.78,
+          "shares": 2453306
         }
       ],
       "AMD": [
@@ -909220,6 +912487,11 @@
           "date": "2026-11-30",
           "weight": 2.48,
           "shares": 89660
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.43,
+          "shares": 89367
         }
       ],
       "RKLB UQ": [
@@ -910669,6 +913941,11 @@
           "date": "2026-11-30",
           "weight": 2.68,
           "shares": 62783
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.62,
+          "shares": 62578
         }
       ],
       "PLTR": [
@@ -911446,6 +914723,11 @@
           "date": "2026-11-30",
           "weight": 4.0,
           "shares": 356398
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.8,
+          "shares": 355234
         }
       ],
       "GOOG": [
@@ -912223,6 +915505,11 @@
           "date": "2026-11-30",
           "weight": 4.04,
           "shares": 227569
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 4.2,
+          "shares": 226826
         }
       ],
       "LHX": [
@@ -913000,6 +916287,11 @@
           "date": "2026-11-30",
           "weight": 3.67,
           "shares": 211477
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.58,
+          "shares": 210786
         }
       ],
       "AVAV": [
@@ -913777,6 +917069,11 @@
           "date": "2026-11-30",
           "weight": 2.92,
           "shares": 466922
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.96,
+          "shares": 465397
         }
       ],
       "ACHR": [
@@ -914554,6 +917851,11 @@
           "date": "2026-11-30",
           "weight": 2.67,
           "shares": 12715384
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.68,
+          "shares": 12673831
         }
       ],
       "AMZN": [
@@ -915331,6 +918633,11 @@
           "date": "2026-11-30",
           "weight": 3.97,
           "shares": 239428
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.92,
+          "shares": 238646
         }
       ],
       "TSM": [
@@ -916108,6 +919415,11 @@
           "date": "2026-11-30",
           "weight": 2.76,
           "shares": 119783
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.77,
+          "shares": 119392
         }
       ],
       "LUNR": [
@@ -916885,6 +920197,11 @@
           "date": "2026-11-30",
           "weight": 2.06,
           "shares": 3154110
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.19,
+          "shares": 3143803
         }
       ],
       "TRMB": [
@@ -917662,6 +920979,11 @@
           "date": "2026-11-30",
           "weight": 2.38,
           "shares": 653570
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.27,
+          "shares": 651435
         }
       ],
       "NVDA": [
@@ -918439,6 +921761,11 @@
           "date": "2026-11-30",
           "weight": 4.72,
           "shares": 481602
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 4.65,
+          "shares": 480029
         }
       ],
       "CAT": [
@@ -919216,6 +922543,11 @@
           "date": "2026-11-30",
           "weight": 1.15,
           "shares": 31417
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.14,
+          "shares": 31315
         }
       ],
       "SYM UQ": [
@@ -919993,6 +923325,11 @@
           "date": "2026-11-30",
           "weight": 2.15,
           "shares": 851495
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.15,
+          "shares": 848713
         }
       ],
       "BWXT": [
@@ -920770,6 +924107,11 @@
           "date": "2026-11-30",
           "weight": 1.5,
           "shares": 197618
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.5,
+          "shares": 196973
         }
       ],
       "CCJ": [
@@ -921547,6 +924889,11 @@
           "date": "2026-11-30",
           "weight": 1.39,
           "shares": 334510
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.39,
+          "shares": 333417
         }
       ],
       "BIDU": [
@@ -922324,6 +925671,11 @@
           "date": "2026-11-30",
           "weight": 0.79,
           "shares": 192007
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.78,
+          "shares": 191380
         }
       ],
       "KMTUY": [
@@ -923101,6 +926453,11 @@
           "date": "2026-11-30",
           "weight": 1.85,
           "shares": 765859
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.8,
+          "shares": 763357
         }
       ],
       "IRDM": [
@@ -924225,6 +927582,11 @@
           "date": "2026-11-30",
           "weight": 0.98,
           "shares": 21927
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.97,
+          "shares": 21856
         }
       ],
       "AVGO": [
@@ -925002,6 +928364,11 @@
           "date": "2026-11-30",
           "weight": 1.74,
           "shares": 85440
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.75,
+          "shares": 85161
         }
       ],
       "JOBY": [
@@ -925779,6 +929146,11 @@
           "date": "2026-11-30",
           "weight": 1.44,
           "shares": 5470819
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.39,
+          "shares": 5452941
         }
       ],
       "AUR": [
@@ -926556,6 +929928,11 @@
           "date": "2026-11-30",
           "weight": 1.43,
           "shares": 5474614
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.44,
+          "shares": 5456724
         }
       ],
       "ISRG": [
@@ -927333,6 +930710,11 @@
           "date": "2026-11-30",
           "weight": 1.98,
           "shares": 70689
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.92,
+          "shares": 70458
         }
       ],
       "WRD": [
@@ -928110,6 +931492,11 @@
           "date": "2026-11-30",
           "weight": 0.8,
           "shares": 3885521
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.8,
+          "shares": 3872824
         }
       ],
       "KDK": [
@@ -928887,6 +932274,11 @@
           "date": "2026-11-30",
           "weight": 0.7,
           "shares": 8429836
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.78,
+          "shares": 8402288
         }
       ],
       "BYDDY": [
@@ -930421,6 +933813,11 @@
           "date": "2026-11-30",
           "weight": 1.59,
           "shares": 145304
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.55,
+          "shares": 144830
         }
       ],
       "OKLO": [
@@ -931198,6 +934595,11 @@
           "date": "2026-11-30",
           "weight": 0.85,
           "shares": 622602
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.85,
+          "shares": 620568
         }
       ],
       "TDY": [
@@ -932487,6 +935889,11 @@
           "date": "2026-11-30",
           "weight": 0.83,
           "shares": 30487
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.82,
+          "shares": 30388
         }
       ],
       "PONY": [
@@ -933264,6 +936671,11 @@
           "date": "2026-11-30",
           "weight": 0.69,
           "shares": 3046797
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.65,
+          "shares": 3036841
         }
       ],
       "SRTA": [
@@ -934363,6 +937775,11 @@
           "date": "2026-11-30",
           "weight": 0.92,
           "shares": 1704445
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.93,
+          "shares": 1698875
         }
       ],
       "GOOGL": [
@@ -935337,6 +938754,11 @@
           "date": "2026-11-30",
           "weight": 10.23,
           "shares": 1174648
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 10.25,
+          "shares": 1170810
         }
       ],
       "RKLB": [
@@ -935444,6 +938866,11 @@
           "date": "2026-11-30",
           "weight": 4.28,
           "shares": 1289236
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 4.43,
+          "shares": 1285023
         }
       ]
     }
@@ -1100758,6 +1104185,488 @@
           }
         ],
         "total_holdings": 33
+      },
+      {
+        "date": "2026-12-01",
+        "etf": "ARKG",
+        "code": "ARKG",
+        "nav": null,
+        "aum_billion": null,
+        "holdings": [
+          {
+            "ticker": "TWST",
+            "name": "TWIST BIOSCIENCE CORP",
+            "shares": 1233121,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 8.47,
+            "sector": "미분류",
+            "prev_shares": 1225211,
+            "prev_weight": 8.33,
+            "weight_chg": 0.14,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TEM",
+            "name": "TEMPUS AI INC-CL A",
+            "shares": 2361597,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 8.33,
+            "sector": "미분류",
+            "prev_shares": 2346442,
+            "prev_weight": 8.12,
+            "weight_chg": 0.21,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "TXG",
+            "name": "10X GENOMICS INC-CLASS A",
+            "shares": 2152236,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 7.38,
+            "sector": "미분류",
+            "prev_shares": 2138426,
+            "prev_weight": 7.48,
+            "weight_chg": -0.1,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CRSP",
+            "name": "CRISPR THERAPEUTICS AG",
+            "shares": 2143430,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 5.48,
+            "sector": "미분류",
+            "prev_shares": 2129675,
+            "prev_weight": 5.58,
+            "weight_chg": -0.1,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ABSI",
+            "name": "ABSCI CORP",
+            "shares": 9327243,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 5.15,
+            "sector": "미분류",
+            "prev_shares": 9267378,
+            "prev_weight": 5.49,
+            "weight_chg": -0.34,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "GH",
+            "name": "GUARDANT HEALTH INC",
+            "shares": 527131,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 5.12,
+            "sector": "미분류",
+            "prev_shares": 523751,
+            "prev_weight": 5.06,
+            "weight_chg": 0.06,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NTRA",
+            "name": "NATERA INC",
+            "shares": 245961,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 4.64,
+            "sector": "미분류",
+            "prev_shares": 244386,
+            "prev_weight": 4.6,
+            "weight_chg": 0.04,
+            "shares_chg_pct": 0.64,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ILMN",
+            "name": "ILLUMINA INC",
+            "shares": 363923,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 4.57,
+            "sector": "미분류",
+            "prev_shares": 361588,
+            "prev_weight": 4.6,
+            "weight_chg": -0.03,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "LLY",
+            "name": "ELI LILLY & CO",
+            "shares": 54304,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 4.46,
+            "sector": "바이오",
+            "prev_shares": 53959,
+            "prev_weight": 4.65,
+            "weight_chg": -0.19,
+            "shares_chg_pct": 0.64,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BEAM",
+            "name": "BEAM THERAPEUTICS INC",
+            "shares": 2601197,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.92,
+            "sector": "미분류",
+            "prev_shares": 2583217,
+            "prev_weight": 3.84,
+            "weight_chg": 0.08,
+            "shares_chg_pct": 0.7,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CDNA",
+            "name": "CAREDX INC",
+            "shares": 715729,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.32,
+            "sector": "미분류",
+            "prev_shares": 711139,
+            "prev_weight": 3.4,
+            "weight_chg": -0.08,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SDGR",
+            "name": "SCHRODINGER INC",
+            "shares": 2107539,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 3.23,
+            "sector": "미분류",
+            "prev_shares": 2094014,
+            "prev_weight": 3.18,
+            "weight_chg": 0.05,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CMPS",
+            "name": "COMPASS PATHWAYS PLC",
+            "shares": 5120660,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.92,
+            "sector": "미분류",
+            "prev_shares": 5087795,
+            "prev_weight": 3.01,
+            "weight_chg": -0.09,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ADPT",
+            "name": "ADAPTIVE BIOTECHNOLOGIES",
+            "shares": 1523570,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.77,
+            "sector": "미분류",
+            "prev_shares": 1513795,
+            "prev_weight": 2.7,
+            "weight_chg": 0.07,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "VCYT",
+            "name": "VERACYTE INC",
+            "shares": 1608047,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.59,
+            "sector": "미분류",
+            "prev_shares": 1597727,
+            "prev_weight": 2.57,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "RXRX",
+            "name": "RECURSION PHARMACEUTICALS-A",
+            "shares": 13475177,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.41,
+            "sector": "미분류",
+            "prev_shares": 13388687,
+            "prev_weight": 2.25,
+            "weight_chg": 0.16,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "PRME",
+            "name": "PRIME MEDICINE INC",
+            "shares": 8768009,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.25,
+            "sector": "미분류",
+            "prev_shares": 8711734,
+            "prev_weight": 2.23,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NRIX",
+            "name": "NURIX THERAPEUTICS INC",
+            "shares": 2420982,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 2.1,
+            "sector": "미분류",
+            "prev_shares": 2405447,
+            "prev_weight": 2.19,
+            "weight_chg": -0.09,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ALMR",
+            "name": "ALAMAR BIOSCIENCES INC",
+            "shares": 1047839,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.75,
+            "sector": "미분류",
+            "prev_shares": 1041114,
+            "prev_weight": 1.83,
+            "weight_chg": -0.08,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "NTLA",
+            "name": "INTELLIA THERAPEUTICS INC",
+            "shares": 2824480,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.75,
+            "sector": "미분류",
+            "prev_shares": 2824480,
+            "prev_weight": 1.8,
+            "weight_chg": -0.05,
+            "shares_chg_pct": 0.0,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "WGS",
+            "name": "GENEDX HOLDINGS CORP",
+            "shares": 533728,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.7,
+            "sector": "미분류",
+            "prev_shares": 530303,
+            "prev_weight": 1.61,
+            "weight_chg": 0.09,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "BFLY",
+            "name": "BUTTERFLY NETWORK INC",
+            "shares": 4605301,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.63,
+            "sector": "미분류",
+            "prev_shares": 4575746,
+            "prev_weight": 1.64,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "IAM",
+            "name": "IAMBIC THERAPEUTICS INC",
+            "shares": 1516588,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.55,
+            "sector": "미분류",
+            "prev_shares": 1506858,
+            "prev_weight": 1.43,
+            "weight_chg": 0.12,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "ARCT UQ",
+            "name": "ARCTURUS THERAPEUTICS HOLDIN",
+            "shares": 2810531,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.47,
+            "sector": "미분류",
+            "prev_shares": 2781680,
+            "prev_weight": 1.47,
+            "weight_chg": 0.0,
+            "shares_chg_pct": 1.04,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "IONS",
+            "name": "IONIS PHARMACEUTICALS INC",
+            "shares": 818468,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.39,
+            "sector": "미분류",
+            "prev_shares": 813218,
+            "prev_weight": 1.47,
+            "weight_chg": -0.08,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "SCTX",
+            "name": "SCRIBE THERAPEUTICS INC",
+            "shares": 1395303,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.23,
+            "sector": "미분류",
+            "prev_shares": 1386348,
+            "prev_weight": 1.09,
+            "weight_chg": 0.14,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "KYMR",
+            "name": "KYMERA THERAPEUTICS INC",
+            "shares": 110435,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.13,
+            "sector": "미분류",
+            "prev_shares": 109730,
+            "prev_weight": 1.19,
+            "weight_chg": -0.06,
+            "shares_chg_pct": 0.64,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "MASS",
+            "name": "908 DEVICES INC",
+            "shares": 1839224,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.1,
+            "sector": "미분류",
+            "prev_shares": 1827419,
+            "prev_weight": 1.09,
+            "weight_chg": 0.01,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "PACB",
+            "name": "PACIFIC BIOSCIENCES OF CALIF",
+            "shares": 11311519,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.1,
+            "sector": "미분류",
+            "prev_shares": 11238919,
+            "prev_weight": 1.11,
+            "weight_chg": -0.01,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "GENB",
+            "name": "GENERATE BIOMEDICINES INC",
+            "shares": 1475338,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 1.07,
+            "sector": "미분류",
+            "prev_shares": 1465873,
+            "prev_weight": 1.05,
+            "weight_chg": 0.02,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "CERS",
+            "name": "CERUS CORP",
+            "shares": 7493008,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.94,
+            "sector": "미분류",
+            "prev_shares": 7444918,
+            "prev_weight": 0.96,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "FRNM",
+            "name": "FREENOME INC",
+            "shares": 1606132,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.94,
+            "sector": "미분류",
+            "prev_shares": 1595827,
+            "prev_weight": 0.96,
+            "weight_chg": -0.02,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          },
+          {
+            "ticker": "QSI",
+            "name": "QUANTUM-SI INC",
+            "shares": 6526247,
+            "value_krw": null,
+            "value_usd": null,
+            "weight": 0.36,
+            "sector": "미분류",
+            "prev_shares": 6484362,
+            "prev_weight": 0.35,
+            "weight_chg": 0.01,
+            "shares_chg_pct": 0.65,
+            "signal": "price_effect"
+          }
+        ],
+        "sectors": [
+          {
+            "sector": "미분류",
+            "weight": 93.76
+          },
+          {
+            "sector": "바이오",
+            "weight": 4.46
+          }
+        ],
+        "total_holdings": 33
       }
     ],
     "history": {
@@ -1101541,6 +1105450,11 @@
           "date": "2026-11-30",
           "weight": 5.58,
           "shares": 2129675
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 5.48,
+          "shares": 2143430
         }
       ],
       "TWST": [
@@ -1102323,6 +1106237,11 @@
           "date": "2026-11-30",
           "weight": 8.33,
           "shares": 1225211
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 8.47,
+          "shares": 1233121
         }
       ],
       "TEM": [
@@ -1103105,6 +1107024,11 @@
           "date": "2026-11-30",
           "weight": 8.12,
           "shares": 2346442
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 8.33,
+          "shares": 2361597
         }
       ],
       "TXG": [
@@ -1103887,6 +1107811,11 @@
           "date": "2026-11-30",
           "weight": 7.48,
           "shares": 2138426
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 7.38,
+          "shares": 2152236
         }
       ],
       "BEAM": [
@@ -1104669,6 +1108598,11 @@
           "date": "2026-11-30",
           "weight": 3.84,
           "shares": 2583217
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.92,
+          "shares": 2601197
         }
       ],
       "PSNL": [
@@ -1106153,6 +1110087,11 @@
           "date": "2026-11-30",
           "weight": 4.6,
           "shares": 361588
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 4.57,
+          "shares": 363923
         }
       ],
       "NTRA": [
@@ -1106935,6 +1110874,11 @@
           "date": "2026-11-30",
           "weight": 4.6,
           "shares": 244386
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 4.64,
+          "shares": 245961
         }
       ],
       "RXRX": [
@@ -1107717,6 +1111661,11 @@
           "date": "2026-11-30",
           "weight": 2.25,
           "shares": 13388687
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.41,
+          "shares": 13475177
         }
       ],
       "NTLA": [
@@ -1108498,6 +1112447,11 @@
         {
           "date": "2026-11-30",
           "weight": 1.8,
+          "shares": 2824480
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.75,
           "shares": 2824480
         }
       ],
@@ -1109281,6 +1113235,11 @@
           "date": "2026-11-30",
           "weight": 5.06,
           "shares": 523751
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 5.12,
+          "shares": 527131
         }
       ],
       "CDNA": [
@@ -1110063,6 +1114022,11 @@
           "date": "2026-11-30",
           "weight": 3.4,
           "shares": 711139
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.32,
+          "shares": 715729
         }
       ],
       "ABSI": [
@@ -1110845,6 +1114809,11 @@
           "date": "2026-11-30",
           "weight": 5.49,
           "shares": 9267378
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 5.15,
+          "shares": 9327243
         }
       ],
       "VCYT": [
@@ -1111627,6 +1115596,11 @@
           "date": "2026-11-30",
           "weight": 2.57,
           "shares": 1597727
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.59,
+          "shares": 1608047
         }
       ],
       "ADPT": [
@@ -1112409,6 +1116383,11 @@
           "date": "2026-11-30",
           "weight": 2.7,
           "shares": 1513795
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.77,
+          "shares": 1523570
         }
       ],
       "NRIX": [
@@ -1113191,6 +1117170,11 @@
           "date": "2026-11-30",
           "weight": 2.19,
           "shares": 2405447
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.1,
+          "shares": 2420982
         }
       ],
       "WGS": [
@@ -1113973,6 +1117957,11 @@
           "date": "2026-11-30",
           "weight": 1.61,
           "shares": 530303
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.7,
+          "shares": 533728
         }
       ],
       "SDGR": [
@@ -1114755,6 +1118744,11 @@
           "date": "2026-11-30",
           "weight": 3.18,
           "shares": 2094014
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 3.23,
+          "shares": 2107539
         }
       ],
       "BFLY": [
@@ -1115537,6 +1119531,11 @@
           "date": "2026-11-30",
           "weight": 1.64,
           "shares": 4575746
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.63,
+          "shares": 4605301
         }
       ],
       "ARCT UQ": [
@@ -1116319,6 +1120318,11 @@
           "date": "2026-11-30",
           "weight": 1.47,
           "shares": 2781680
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.47,
+          "shares": 2810531
         }
       ],
       "IONS": [
@@ -1117101,6 +1121105,11 @@
           "date": "2026-11-30",
           "weight": 1.47,
           "shares": 813218
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.39,
+          "shares": 818468
         }
       ],
       "CMPS": [
@@ -1117883,6 +1121892,11 @@
           "date": "2026-11-30",
           "weight": 3.01,
           "shares": 5087795
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.92,
+          "shares": 5120660
         }
       ],
       "PRME": [
@@ -1118665,6 +1122679,11 @@
           "date": "2026-11-30",
           "weight": 2.23,
           "shares": 8711734
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 2.25,
+          "shares": 8768009
         }
       ],
       "PACB": [
@@ -1119447,6 +1123466,11 @@
           "date": "2026-11-30",
           "weight": 1.11,
           "shares": 11238919
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.1,
+          "shares": 11311519
         }
       ],
       "ATAI UQ": [
@@ -1120651,6 +1124675,11 @@
           "date": "2026-11-30",
           "weight": 0.96,
           "shares": 7444918
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.94,
+          "shares": 7493008
         }
       ],
       "MASS": [
@@ -1121433,6 +1125462,11 @@
           "date": "2026-11-30",
           "weight": 1.09,
           "shares": 1827419
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.1,
+          "shares": 1839224
         }
       ],
       "BNTX": [
@@ -1122497,6 +1126531,11 @@
           "date": "2026-11-30",
           "weight": 4.65,
           "shares": 53959
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 4.46,
+          "shares": 54304
         }
       ],
       "QSI": [
@@ -1123279,6 +1127318,11 @@
           "date": "2026-11-30",
           "weight": 0.35,
           "shares": 6484362
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.36,
+          "shares": 6526247
         }
       ],
       "GENB": [
@@ -1124061,6 +1128105,11 @@
           "date": "2026-11-30",
           "weight": 1.05,
           "shares": 1465873
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.07,
+          "shares": 1475338
         }
       ],
       "ALMR": [
@@ -1124818,6 +1128867,11 @@
           "date": "2026-11-30",
           "weight": 1.83,
           "shares": 1041114
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.75,
+          "shares": 1047839
         }
       ],
       "SCTX": [
@@ -1125255,6 +1129309,11 @@
           "date": "2026-11-30",
           "weight": 1.09,
           "shares": 1386348
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.23,
+          "shares": 1395303
         }
       ],
       "FRNM": [
@@ -1125627,6 +1129686,11 @@
           "date": "2026-11-30",
           "weight": 0.96,
           "shares": 1595827
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 0.94,
+          "shares": 1606132
         }
       ],
       "KYMR": [
@@ -1125819,6 +1129883,11 @@
           "date": "2026-11-30",
           "weight": 1.19,
           "shares": 109730
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.13,
+          "shares": 110435
         }
       ],
       "IAM": [
@@ -1125966,6 +1130035,11 @@
           "date": "2026-11-30",
           "weight": 1.43,
           "shares": 1506858
+        },
+        {
+          "date": "2026-12-01",
+          "weight": 1.55,
+          "shares": 1516588
         }
       ]
     }
@@ -1125975,55 +1130049,55 @@
       "ticker": "AMZN",
       "name": "Amazon.com Inc",
       "sector": "빅테크",
-      "time_weight": 6.82,
+      "time_weight": 6.78,
       "koact_weight": 8.25,
-      "both": true
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc",
-      "sector": "반도체",
-      "time_weight": 3.8,
-      "koact_weight": 8.63,
-      "both": true
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corp",
-      "sector": "빅테크",
-      "time_weight": 7.1,
-      "koact_weight": 5.13,
       "both": true
     },
     {
       "ticker": "BE",
       "name": "Bloom Energy Corp",
       "sector": "에너지",
-      "time_weight": 3.24,
+      "time_weight": 5.74,
       "koact_weight": 8.17,
       "both": true
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "sector": "반도체",
-      "time_weight": 2.67,
-      "koact_weight": 8.47,
+      "ticker": "MSFT",
+      "name": "Microsoft Corp",
+      "sector": "빅테크",
+      "time_weight": 6.8,
+      "koact_weight": 5.13,
       "both": true
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc",
       "sector": "빅테크",
-      "time_weight": 5.56,
+      "time_weight": 6.85,
       "koact_weight": 5.05,
+      "both": true
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "sector": "반도체",
+      "time_weight": 3.23,
+      "koact_weight": 8.63,
+      "both": true
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "sector": "반도체",
+      "time_weight": 2.69,
+      "koact_weight": 8.47,
       "both": true
     },
     {
       "ticker": "MU",
       "name": "Micron Technology Inc",
       "sector": "반도체",
-      "time_weight": 1.39,
+      "time_weight": 1.43,
       "koact_weight": 8.6,
       "both": true
     },
@@ -1126031,7 +1130105,7 @@
       "ticker": "TSLA",
       "name": "Tesla Inc",
       "sector": "빅테크",
-      "time_weight": 4.9,
+      "time_weight": 4.92,
       "koact_weight": 2.28,
       "both": true
     },
@@ -1126039,15 +1130113,23 @@
       "ticker": "AAPL",
       "name": "Apple Inc",
       "sector": "빅테크",
-      "time_weight": 6.98,
+      "time_weight": 6.75,
       "koact_weight": null,
       "both": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc",
+      "sector": "빅테크",
+      "time_weight": 4.9,
+      "koact_weight": 1.61,
+      "both": true
     },
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc",
       "sector": "소프트웨어",
-      "time_weight": 2.41,
+      "time_weight": 2.32,
       "koact_weight": 3.92,
       "both": true
     },
@@ -1126055,31 +1130137,15 @@
       "ticker": "ANET",
       "name": "Arista Networks Inc",
       "sector": "미분류",
-      "time_weight": 1.39,
+      "time_weight": 1.44,
       "koact_weight": 4.39,
-      "both": true
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms Inc",
-      "sector": "빅테크",
-      "time_weight": 3.92,
-      "koact_weight": 1.61,
-      "both": true
-    },
-    {
-      "ticker": "LLY",
-      "name": "Eli Lilly & Co",
-      "sector": "바이오",
-      "time_weight": 1.9,
-      "koact_weight": 3.23,
       "both": true
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp",
       "sector": "미분류",
-      "time_weight": 2.86,
+      "time_weight": 2.89,
       "koact_weight": 2.14,
       "both": true
     },
@@ -1126092,19 +1130158,11 @@
       "both": false
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "sector": "반도체",
-      "time_weight": 3.78,
-      "koact_weight": 0.14,
-      "both": true
-    },
-    {
-      "ticker": "TXN",
-      "name": "Texas Instruments Inc",
-      "sector": "미분류",
-      "time_weight": 2.36,
-      "koact_weight": 1.47,
+      "ticker": "LLY",
+      "name": "Eli Lilly & Co",
+      "sector": "바이오",
+      "time_weight": 1.32,
+      "koact_weight": 3.23,
       "both": true
     },
     {
@@ -1126116,28 +1130174,36 @@
       "both": false
     },
     {
-      "ticker": "LITE",
-      "name": "Lumentum Holdings Inc",
-      "sector": "광통신",
-      "time_weight": 0.6,
-      "koact_weight": 2.74,
-      "both": true
-    },
-    {
       "ticker": "PANW",
       "name": "Palo Alto Networks Inc",
       "sector": "미분류",
-      "time_weight": 2.85,
+      "time_weight": 3.05,
       "koact_weight": 0.37,
       "both": true
     },
     {
-      "ticker": "NQZ6",
-      "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+      "ticker": "LITE",
+      "name": "Lumentum Holdings Inc",
+      "sector": "광통신",
+      "time_weight": 0.62,
+      "koact_weight": 2.74,
+      "both": true
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "sector": "반도체",
+      "time_weight": 3.22,
+      "koact_weight": 0.14,
+      "both": true
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Inc",
       "sector": "미분류",
-      "time_weight": 3.12,
-      "koact_weight": null,
-      "both": false
+      "time_weight": 1.82,
+      "koact_weight": 1.47,
+      "both": true
     },
     {
       "ticker": "UNH",
@@ -1126148,10 +1130214,18 @@
       "both": false
     },
     {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Inc",
+      "ticker": "NQZ6",
+      "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
       "sector": "미분류",
-      "time_weight": 2.86,
+      "time_weight": 3.07,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic PBC",
+      "sector": "미분류",
+      "time_weight": 2.89,
       "koact_weight": null,
       "both": false
     },
@@ -1126159,7 +1130233,7 @@
       "ticker": "OKTA",
       "name": "Okta Inc",
       "sector": "미분류",
-      "time_weight": 1.57,
+      "time_weight": 1.59,
       "koact_weight": 1.15,
       "both": true
     },
@@ -1126167,7 +1130241,7 @@
       "ticker": "CRWD",
       "name": "Crowdstrike Holdings Inc",
       "sector": "소프트웨어",
-      "time_weight": 1.86,
+      "time_weight": 2.0,
       "koact_weight": 0.57,
       "both": true
     },
@@ -1126175,57 +1130249,33 @@
       "ticker": "SKHY",
       "name": "SK hynix Inc",
       "sector": "미분류",
-      "time_weight": 1.74,
+      "time_weight": 1.83,
       "koact_weight": 0.43,
       "both": true
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Inc",
+      "sector": "미분류",
+      "time_weight": 2.16,
+      "koact_weight": null,
+      "both": false
     },
     {
       "ticker": "INTC",
       "name": "Intel Corp",
       "sector": "반도체",
-      "time_weight": 1.8,
+      "time_weight": 1.81,
       "koact_weight": 0.32,
       "both": true
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc",
-      "sector": "에너지",
-      "time_weight": 1.86,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "sector": "반도체",
-      "time_weight": 1.86,
-      "koact_weight": null,
-      "both": false
     },
     {
       "ticker": "STX",
       "name": "Seagate Technology Holdings PLC",
       "sector": "스토리지",
-      "time_weight": 1.09,
+      "time_weight": 1.28,
       "koact_weight": 0.58,
       "both": true
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic PBC",
-      "sector": "미분류",
-      "time_weight": 1.66,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "XEL",
-      "name": "Xcel Energy Inc",
-      "sector": "미분류",
-      "time_weight": 1.6,
-      "koact_weight": null,
-      "both": false
     },
     {
       "ticker": "AXTI",
@@ -1126247,7 +1130297,7 @@
       "ticker": "WDC",
       "name": "Western Digital Corp",
       "sector": "스토리지",
-      "time_weight": 1.02,
+      "time_weight": 1.09,
       "koact_weight": 0.41,
       "both": true
     },
@@ -1126260,10 +1130310,10 @@
       "both": false
     },
     {
-      "ticker": "KLAC",
-      "name": "KLA Corp",
-      "sector": "반도체",
-      "time_weight": 1.07,
+      "ticker": "XEL",
+      "name": "Xcel Energy Inc",
+      "sector": "미분류",
+      "time_weight": 1.05,
       "koact_weight": null,
       "both": false
     },
@@ -1126271,9 +1130321,17 @@
       "ticker": "SNDK",
       "name": "Sandisk Corp",
       "sector": "스토리지",
-      "time_weight": 0.66,
+      "time_weight": 0.68,
       "koact_weight": 0.28,
       "both": true
+    },
+    {
+      "ticker": "QNT",
+      "name": "Quantinuum Inc",
+      "sector": "미분류",
+      "time_weight": 0.95,
+      "koact_weight": null,
+      "both": false
     },
     {
       "ticker": "CRCL",
@@ -1126284,17 +1130342,17 @@
       "both": false
     },
     {
-      "ticker": "QNT",
-      "name": "Quantinuum Inc",
-      "sector": "미분류",
-      "time_weight": 0.89,
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "sector": "반도체",
+      "time_weight": 0.9,
       "koact_weight": null,
       "both": false
     },
     {
-      "ticker": "NEE",
-      "name": "NextEra Energy Inc",
-      "sector": "미분류",
+      "ticker": "GEV",
+      "name": "GE Vernova Inc",
+      "sector": "에너지",
       "time_weight": 0.88,
       "koact_weight": null,
       "both": false
@@ -1126303,15 +1130361,31 @@
       "ticker": "TER",
       "name": "Teradyne Inc",
       "sector": "반도체",
-      "time_weight": 0.48,
+      "time_weight": 0.49,
       "koact_weight": 0.38,
       "both": true
     },
     {
-      "ticker": "BSP",
-      "name": "Bending Spoons SpA",
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc",
       "sector": "미분류",
-      "time_weight": 0.82,
+      "time_weight": 0.74,
+      "koact_weight": 0.12,
+      "both": true
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy Inc",
+      "sector": "미분류",
+      "time_weight": 0.85,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs Inc",
+      "sector": "미분류",
+      "time_weight": 0.83,
       "koact_weight": null,
       "both": false
     },
@@ -1126324,34 +1130398,26 @@
       "both": false
     },
     {
-      "ticker": "ALAB",
-      "name": "Astera Labs Inc",
-      "sector": "미분류",
-      "time_weight": 0.81,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "DELL",
-      "name": "Dell Technologies Inc",
-      "sector": "미분류",
-      "time_weight": 0.68,
-      "koact_weight": 0.12,
-      "both": true
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems Inc",
+      "ticker": "IONQ",
+      "name": "IonQ Inc",
       "sector": "미분류",
       "time_weight": 0.77,
       "koact_weight": null,
       "both": false
     },
     {
-      "ticker": "IONQ",
-      "name": "IonQ Inc",
+      "ticker": "BSP",
+      "name": "Bending Spoons SpA",
       "sector": "미분류",
-      "time_weight": 0.75,
+      "time_weight": 0.76,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc",
+      "sector": "미분류",
+      "time_weight": 0.76,
       "koact_weight": null,
       "both": false
     },
@@ -1126367,7 +1130433,7 @@
       "ticker": "CRWV",
       "name": "CoreWeave Inc",
       "sector": "AI/클라우드",
-      "time_weight": 0.6,
+      "time_weight": 0.64,
       "koact_weight": null,
       "both": false
     },
@@ -1126375,7 +1130441,7 @@
       "ticker": "MRVL",
       "name": "Marvell Technology Inc",
       "sector": "반도체",
-      "time_weight": 0.6,
+      "time_weight": 0.63,
       "koact_weight": null,
       "both": false
     },
@@ -1126383,7 +1130449,23 @@
       "ticker": "NBIS",
       "name": "Nebius Group NV",
       "sector": "소프트웨어",
-      "time_weight": 0.59,
+      "time_weight": 0.61,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "AGLT",
+      "name": "Agility Robotics Inc",
+      "sector": "미분류",
+      "time_weight": 0.6,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corp",
+      "sector": "반도체",
+      "time_weight": 0.58,
       "koact_weight": null,
       "both": false
     },
@@ -1126393,22 +1130475,6 @@
       "sector": "소프트웨어",
       "time_weight": null,
       "koact_weight": 0.52,
-      "both": false
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde PLC",
-      "sector": "미분류",
-      "time_weight": 0.52,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "AGLT",
-      "name": "Agility Robotics Inc",
-      "sector": "미분류",
-      "time_weight": 0.5,
-      "koact_weight": null,
       "both": false
     },
     {
@@ -1126513,7 +1130579,7 @@
       "ticker": "356860",
       "name": "티엘비",
       "sector": "반도체소재",
-      "time_weight": 3.29,
+      "time_weight": 3.37,
       "koact_weight": 6.23,
       "both": true
     },
@@ -1126521,7 +1130587,7 @@
       "ticker": "222800",
       "name": "심텍",
       "sector": "반도체소재",
-      "time_weight": 4.35,
+      "time_weight": 4.41,
       "koact_weight": 4.84,
       "both": true
     },
@@ -1126529,7 +1130595,7 @@
       "ticker": "031980",
       "name": "피에스케이홀딩스",
       "sector": "반도체장비",
-      "time_weight": 1.78,
+      "time_weight": 1.77,
       "koact_weight": 6.82,
       "both": true
     },
@@ -1126537,7 +1130603,7 @@
       "ticker": "039030",
       "name": "이오테크닉스",
       "sector": "반도체장비",
-      "time_weight": 1.57,
+      "time_weight": 1.53,
       "koact_weight": 5.75,
       "both": true
     },
@@ -1126545,7 +1130611,7 @@
       "ticker": "425420",
       "name": "티에프이",
       "sector": "전자부품",
-      "time_weight": 0.9,
+      "time_weight": 0.87,
       "koact_weight": 5.09,
       "both": true
     },
@@ -1126553,7 +1130619,7 @@
       "ticker": "277810",
       "name": "레인보우로보틱스",
       "sector": "로봇",
-      "time_weight": 5.69,
+      "time_weight": 5.76,
       "koact_weight": 0.19,
       "both": true
     },
@@ -1126561,7 +1130627,7 @@
       "ticker": "108490",
       "name": "로보티즈",
       "sector": "로봇",
-      "time_weight": 4.49,
+      "time_weight": 4.38,
       "koact_weight": 1.24,
       "both": true
     },
@@ -1126569,7 +1130635,7 @@
       "ticker": "095610",
       "name": "테스",
       "sector": "반도체장비",
-      "time_weight": 1.57,
+      "time_weight": 1.55,
       "koact_weight": 3.72,
       "both": true
     },
@@ -1126577,7 +1130643,7 @@
       "ticker": "218410",
       "name": "RFHIC",
       "sector": "반도체",
-      "time_weight": 2.46,
+      "time_weight": 2.39,
       "koact_weight": 2.17,
       "both": true
     },
@@ -1126585,7 +1130651,7 @@
       "ticker": "196170",
       "name": "알테오젠",
       "sector": "바이오",
-      "time_weight": 3.98,
+      "time_weight": 3.9,
       "koact_weight": 0.48,
       "both": true
     },
@@ -1126593,7 +1130659,7 @@
       "ticker": "086520",
       "name": "에코프로",
       "sector": "2차전지",
-      "time_weight": 3.9,
+      "time_weight": 3.8,
       "koact_weight": 0.26,
       "both": true
     },
@@ -1126601,33 +1130667,41 @@
       "ticker": "437730",
       "name": "삼현",
       "sector": "산업재",
-      "time_weight": 2.83,
+      "time_weight": 2.78,
       "koact_weight": 1.07,
-      "both": true
-    },
-    {
-      "ticker": "166090",
-      "name": "하나머티리얼즈",
-      "sector": "반도체소재",
-      "time_weight": 1.86,
-      "koact_weight": 1.92,
       "both": true
     },
     {
       "ticker": "036930",
       "name": "주성엔지니어링",
       "sector": "반도체장비",
-      "time_weight": 2.28,
+      "time_weight": 2.23,
       "koact_weight": 1.49,
+      "both": true
+    },
+    {
+      "ticker": "166090",
+      "name": "하나머티리얼즈",
+      "sector": "반도체소재",
+      "time_weight": 1.78,
+      "koact_weight": 1.92,
       "both": true
     },
     {
       "ticker": "226950",
       "name": "올릭스",
       "sector": "바이오",
-      "time_weight": 1.94,
+      "time_weight": 1.89,
       "koact_weight": 1.71,
       "both": true
+    },
+    {
+      "ticker": "053800",
+      "name": "안랩",
+      "sector": "미분류",
+      "time_weight": 3.52,
+      "koact_weight": null,
+      "both": false
     },
     {
       "ticker": "420770",
@@ -1126638,18 +1130712,10 @@
       "both": true
     },
     {
-      "ticker": "053800",
-      "name": "안랩",
-      "sector": "미분류",
-      "time_weight": 3.42,
-      "koact_weight": null,
-      "both": false
-    },
-    {
       "ticker": "058610",
       "name": "에스피지",
       "sector": "산업재",
-      "time_weight": 2.69,
+      "time_weight": 2.73,
       "koact_weight": 0.64,
       "both": true
     },
@@ -1126657,7 +1130723,7 @@
       "ticker": "319660",
       "name": "피에스케이",
       "sector": "반도체장비",
-      "time_weight": 1.32,
+      "time_weight": 1.31,
       "koact_weight": 1.93,
       "both": true
     },
@@ -1126665,31 +1130731,47 @@
       "ticker": "171090",
       "name": "선익시스템",
       "sector": "반도체장비",
-      "time_weight": 0.71,
+      "time_weight": 0.69,
       "koact_weight": 2.39,
       "both": true
+    },
+    {
+      "ticker": "064290",
+      "name": "인텍플러스",
+      "sector": "미분류",
+      "time_weight": 3.01,
+      "koact_weight": null,
+      "both": false
     },
     {
       "ticker": "290550",
       "name": "디케이티",
       "sector": "미분류",
-      "time_weight": 1.83,
+      "time_weight": 1.79,
       "koact_weight": 1.2,
+      "both": true
+    },
+    {
+      "ticker": "126340",
+      "name": "비나텍",
+      "sector": "전자부품",
+      "time_weight": 2.01,
+      "koact_weight": 0.81,
       "both": true
     },
     {
       "ticker": "247540",
       "name": "에코프로비엠",
       "sector": "2차전지",
-      "time_weight": 2.9,
+      "time_weight": 2.82,
       "koact_weight": null,
       "both": false
     },
     {
-      "ticker": "064290",
-      "name": "인텍플러스",
+      "ticker": "059090",
+      "name": "미코",
       "sector": "미분류",
-      "time_weight": 2.81,
+      "time_weight": 2.64,
       "koact_weight": null,
       "both": false
     },
@@ -1126697,55 +1130779,39 @@
       "ticker": "078600",
       "name": "대주전자재료",
       "sector": "2차전지",
-      "time_weight": 1.76,
+      "time_weight": 1.73,
       "koact_weight": 0.77,
+      "both": true
+    },
+    {
+      "ticker": "119850",
+      "name": "지엔씨에너지",
+      "sector": "미분류",
+      "time_weight": 1.3,
+      "koact_weight": 1.16,
       "both": true
     },
     {
       "ticker": "403870",
       "name": "HPSP",
       "sector": "반도체장비",
-      "time_weight": 1.18,
+      "time_weight": 1.15,
       "koact_weight": 1.3,
-      "both": true
-    },
-    {
-      "ticker": "126340",
-      "name": "비나텍",
-      "sector": "전자부품",
-      "time_weight": 1.63,
-      "koact_weight": 0.81,
       "both": true
     },
     {
       "ticker": "468530",
       "name": "프로티나",
       "sector": "바이오",
-      "time_weight": 1.19,
+      "time_weight": 1.17,
       "koact_weight": 1.25,
-      "both": true
-    },
-    {
-      "ticker": "059090",
-      "name": "미코",
-      "sector": "미분류",
-      "time_weight": 2.43,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "119850",
-      "name": "지엔씨에너지",
-      "sector": "미분류",
-      "time_weight": 1.26,
-      "koact_weight": 1.16,
       "both": true
     },
     {
       "ticker": "295310",
       "name": "에이치브이엠",
       "sector": "반도체장비",
-      "time_weight": 2.15,
+      "time_weight": 2.12,
       "koact_weight": 0.2,
       "both": true
     },
@@ -1126753,7 +1130819,7 @@
       "ticker": "095340",
       "name": "ISC",
       "sector": "반도체장비",
-      "time_weight": 1.37,
+      "time_weight": 1.33,
       "koact_weight": 0.78,
       "both": true
     },
@@ -1126766,20 +1130832,20 @@
       "both": false
     },
     {
+      "ticker": "131290",
+      "name": "티에스이",
+      "sector": "미분류",
+      "time_weight": 0.78,
+      "koact_weight": 1.14,
+      "both": true
+    },
+    {
       "ticker": "078350",
       "name": "한양디지텍",
       "sector": "미분류",
       "time_weight": null,
       "koact_weight": 1.91,
       "both": false
-    },
-    {
-      "ticker": "131290",
-      "name": "티에스이",
-      "sector": "미분류",
-      "time_weight": 0.76,
-      "koact_weight": 1.14,
-      "both": true
     },
     {
       "ticker": "043260",
@@ -1126809,7 +1130875,7 @@
       "ticker": "252990",
       "name": "샘씨엔에스",
       "sector": "미분류",
-      "time_weight": 1.14,
+      "time_weight": 1.09,
       "koact_weight": 0.64,
       "both": true
     },
@@ -1126830,10 +1130896,10 @@
       "both": false
     },
     {
-      "ticker": "328130",
-      "name": "루닛",
+      "ticker": "0158S0",
+      "name": "엘리스",
       "sector": "미분류",
-      "time_weight": 1.65,
+      "time_weight": 1.61,
       "koact_weight": null,
       "both": false
     },
@@ -1126859,6 +1130925,14 @@
       "sector": "미분류",
       "time_weight": null,
       "koact_weight": 1.56,
+      "both": false
+    },
+    {
+      "ticker": "328130",
+      "name": "루닛",
+      "sector": "미분류",
+      "time_weight": 1.52,
+      "koact_weight": null,
       "both": false
     },
     {
@@ -1126889,15 +1130963,7 @@
       "ticker": "240810",
       "name": "원익IPS",
       "sector": "반도체장비",
-      "time_weight": 1.37,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "0158S0",
-      "name": "엘리스",
-      "sector": "미분류",
-      "time_weight": 1.36,
+      "time_weight": 1.35,
       "koact_weight": null,
       "both": false
     },
@@ -1126910,19 +1130976,19 @@
       "both": false
     },
     {
+      "ticker": "030530",
+      "name": "원익홀딩스",
+      "sector": "반도체장비",
+      "time_weight": 1.32,
+      "koact_weight": null,
+      "both": false
+    },
+    {
       "ticker": "083450",
       "name": "GST",
       "sector": "반도체장비",
       "time_weight": null,
       "koact_weight": 1.32,
-      "both": false
-    },
-    {
-      "ticker": "030530",
-      "name": "원익홀딩스",
-      "sector": "반도체장비",
-      "time_weight": 1.31,
-      "koact_weight": null,
       "both": false
     },
     {
@@ -1126937,7 +1131003,7 @@
       "ticker": "170920",
       "name": "엘티씨",
       "sector": "미분류",
-      "time_weight": 1.26,
+      "time_weight": 1.27,
       "koact_weight": null,
       "both": false
     },
@@ -1126945,7 +1131011,7 @@
       "ticker": "058470",
       "name": "리노공업",
       "sector": "반도체장비",
-      "time_weight": 0.74,
+      "time_weight": 0.72,
       "koact_weight": 0.4,
       "both": true
     },
@@ -1126961,7 +1131027,7 @@
       "ticker": "327260",
       "name": "RF머트리얼즈",
       "sector": "미분류",
-      "time_weight": 1.07,
+      "time_weight": 1.03,
       "koact_weight": null,
       "both": false
     },
@@ -1126990,22 +1131056,6 @@
       "both": false
     },
     {
-      "ticker": "141080",
-      "name": "리가켐바이오",
-      "sector": "바이오",
-      "time_weight": 0.83,
-      "koact_weight": 0.14,
-      "both": true
-    },
-    {
-      "ticker": "131970",
-      "name": "두산테스나",
-      "sector": "반도체장비",
-      "time_weight": 0.96,
-      "koact_weight": null,
-      "both": false
-    },
-    {
       "ticker": "033640",
       "name": "네패스",
       "sector": "미분류",
@@ -1127014,19 +1131064,27 @@
       "both": false
     },
     {
+      "ticker": "131970",
+      "name": "두산테스나",
+      "sector": "반도체장비",
+      "time_weight": 0.95,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "141080",
+      "name": "리가켐바이오",
+      "sector": "바이오",
+      "time_weight": 0.79,
+      "koact_weight": 0.14,
+      "both": true
+    },
+    {
       "ticker": "107640",
       "name": "한중엔시에스",
       "sector": "반도체장비",
       "time_weight": null,
       "koact_weight": 0.92,
-      "both": false
-    },
-    {
-      "ticker": "347850",
-      "name": "디앤디파마텍",
-      "sector": "바이오",
-      "time_weight": 0.92,
-      "koact_weight": null,
       "both": false
     },
     {
@@ -1127038,24 +1131096,16 @@
       "both": false
     },
     {
-      "ticker": "028300",
-      "name": "HLB",
+      "ticker": "347850",
+      "name": "디앤디파마텍",
       "sector": "바이오",
-      "time_weight": 0.91,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "010170",
-      "name": "대한광통신",
-      "sector": "광통신",
       "time_weight": 0.9,
       "koact_weight": null,
       "both": false
     },
     {
-      "ticker": "491000",
-      "name": "리브스메드",
+      "ticker": "028300",
+      "name": "HLB",
       "sector": "바이오",
       "time_weight": 0.89,
       "koact_weight": null,
@@ -1127070,10 +1131120,34 @@
       "both": false
     },
     {
+      "ticker": "010170",
+      "name": "대한광통신",
+      "sector": "광통신",
+      "time_weight": 0.87,
+      "koact_weight": null,
+      "both": false
+    },
+    {
       "ticker": "347700",
       "name": "스피어",
       "sector": "바이오",
-      "time_weight": 0.85,
+      "time_weight": 0.87,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "491000",
+      "name": "리브스메드",
+      "sector": "바이오",
+      "time_weight": 0.87,
+      "koact_weight": null,
+      "both": false
+    },
+    {
+      "ticker": "089890",
+      "name": "코세스",
+      "sector": "반도체장비",
+      "time_weight": 0.8,
       "koact_weight": null,
       "both": false
     },
@@ -1127083,6 +1131157,14 @@
       "sector": "광통신",
       "time_weight": null,
       "koact_weight": 0.79,
+      "both": false
+    },
+    {
+      "ticker": "080220",
+      "name": "제주반도체",
+      "sector": "미분류",
+      "time_weight": 0.78,
+      "koact_weight": null,
       "both": false
     },
     {
@@ -1127105,22 +1131187,6 @@
       "ticker": "064760",
       "name": "티씨케이",
       "sector": "미분류",
-      "time_weight": 0.76,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "080220",
-      "name": "제주반도체",
-      "sector": "미분류",
-      "time_weight": 0.76,
-      "koact_weight": null,
-      "both": false
-    },
-    {
-      "ticker": "089890",
-      "name": "코세스",
-      "sector": "반도체장비",
       "time_weight": 0.74,
       "koact_weight": null,
       "both": false
@@ -1127129,7 +1131195,7 @@
       "ticker": "067310",
       "name": "하나마이크론",
       "sector": "미분류",
-      "time_weight": 0.7,
+      "time_weight": 0.69,
       "koact_weight": null,
       "both": false
     },
@@ -1127153,7 +1131219,7 @@
       "ticker": "084370",
       "name": "유진테크",
       "sector": "반도체장비",
-      "time_weight": 0.57,
+      "time_weight": 0.58,
       "koact_weight": null,
       "both": false
     },
@@ -1127163,14 +1131229,6 @@
       "sector": "미분류",
       "time_weight": null,
       "koact_weight": 0.54,
-      "both": false
-    },
-    {
-      "ticker": "092870",
-      "name": "엑시콘",
-      "sector": "미분류",
-      "time_weight": 0.51,
-      "koact_weight": null,
       "both": false
     },
     {
@@ -1127187,6 +1131245,14 @@
       "sector": "산업재",
       "time_weight": null,
       "koact_weight": 0.5,
+      "both": false
+    },
+    {
+      "ticker": "092870",
+      "name": "엑시콘",
+      "sector": "미분류",
+      "time_weight": 0.5,
+      "koact_weight": null,
       "both": false
     },
     {
@@ -1127225,7 +1131291,7 @@
       "ticker": "161580",
       "name": "필옵틱스",
       "sector": "미분류",
-      "time_weight": 0.46,
+      "time_weight": 0.45,
       "koact_weight": null,
       "both": false
     },

@@ -1,0 +1,361 @@
+{
+  "etf": "TIME",
+  "code": "426030",
+  "date": "2026-12-02",
+  "nav": 1748580882.0,
+  "aum_billion": 20070,
+  "holdings": [
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc",
+      "shares": 123,
+      "value_krw": 48143636,
+      "weight": 6.85,
+      "sector": "빅테크"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp",
+      "shares": 74,
+      "value_krw": 47809618,
+      "weight": 6.8,
+      "sector": "빅테크"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc",
+      "shares": 139,
+      "value_krw": 47693000,
+      "weight": 6.78,
+      "sector": "빅테크"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc",
+      "shares": 101,
+      "value_krw": 47413379,
+      "weight": 6.75,
+      "sector": "빅테크"
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corp",
+      "shares": 158,
+      "value_krw": 40316569,
+      "weight": 5.74,
+      "sector": "에너지"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "shares": 63,
+      "value_krw": 34564783,
+      "weight": 4.92,
+      "sector": "빅테크"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc",
+      "shares": 41,
+      "value_krw": 34441827,
+      "weight": 4.9,
+      "sector": "빅테크"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "shares": 40,
+      "value_krw": 22691162,
+      "weight": 3.23,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "shares": 112,
+      "value_krw": 22657214,
+      "weight": 3.22,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "NQZ6",
+      "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+      "shares": 0,
+      "value_krw": 21562783,
+      "weight": 3.07,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks Inc",
+      "shares": 40,
+      "value_krw": 21427654,
+      "weight": 3.05,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic PBC",
+      "shares": 144,
+      "value_krw": 20327521,
+      "weight": 2.89,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies Corp",
+      "shares": 111,
+      "value_krw": 20301424,
+      "weight": 2.89,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "shares": 44,
+      "value_krw": 18922386,
+      "weight": 2.69,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc",
+      "shares": 73,
+      "value_krw": 16301044,
+      "weight": 2.32,
+      "sector": "소프트웨어"
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Inc",
+      "shares": 67,
+      "value_krw": 15169138,
+      "weight": 2.16,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "Crowdstrike Holdings Inc",
+      "shares": 45,
+      "value_krw": 14037829,
+      "weight": 2.0,
+      "sector": "소프트웨어"
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK hynix Inc",
+      "shares": 76,
+      "value_krw": 12845877,
+      "weight": 1.83,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Inc",
+      "shares": 34,
+      "value_krw": 12824660,
+      "weight": 1.82,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corp",
+      "shares": 162,
+      "value_krw": 12717829,
+      "weight": 1.81,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta Inc",
+      "shares": 39,
+      "value_krw": 11181409,
+      "weight": 1.59,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks Inc",
+      "shares": 42,
+      "value_krw": 10143948,
+      "weight": 1.44,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology Inc",
+      "shares": 11,
+      "value_krw": 10071809,
+      "weight": 1.43,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly & Co",
+      "shares": 5,
+      "value_krw": 9245038,
+      "weight": 1.32,
+      "sector": "바이오"
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology Holdings PLC",
+      "shares": 12,
+      "value_krw": 8968520,
+      "weight": 1.28,
+      "sector": "스토리지"
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital Corp",
+      "shares": 18,
+      "value_krw": 7677243,
+      "weight": 1.09,
+      "sector": "스토리지"
+    },
+    {
+      "ticker": "XEL",
+      "name": "Xcel Energy Inc",
+      "shares": 69,
+      "value_krw": 7391442,
+      "weight": 1.05,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "QNT",
+      "name": "Quantinuum Inc",
+      "shares": 136,
+      "value_krw": 6663917,
+      "weight": 0.95,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "shares": 13,
+      "value_krw": 6298723,
+      "weight": 0.9,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc",
+      "shares": 6,
+      "value_krw": 6176390,
+      "weight": 0.88,
+      "sector": "에너지"
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy Inc",
+      "shares": 53,
+      "value_krw": 5974080,
+      "weight": 0.85,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs Inc",
+      "shares": 20,
+      "value_krw": 5814948,
+      "weight": 0.83,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "IONQ",
+      "name": "IonQ Inc",
+      "shares": 155,
+      "value_krw": 5397624,
+      "weight": 0.77,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc",
+      "shares": 41,
+      "value_krw": 5335337,
+      "weight": 0.76,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "BSP",
+      "name": "Bending Spoons SpA",
+      "shares": 93,
+      "value_krw": 5316639,
+      "weight": 0.76,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc",
+      "shares": 12,
+      "value_krw": 5225894,
+      "weight": 0.74,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corp",
+      "shares": 40,
+      "value_krw": 4764942,
+      "weight": 0.68,
+      "sector": "스토리지"
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave Inc",
+      "shares": 71,
+      "value_krw": 4515582,
+      "weight": 0.64,
+      "sector": "AI/클라우드"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology Inc",
+      "shares": 23,
+      "value_krw": 4420408,
+      "weight": 0.63,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum Holdings Inc",
+      "shares": 6,
+      "value_krw": 4382017,
+      "weight": 0.62,
+      "sector": "광통신"
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group NV",
+      "shares": 34,
+      "value_krw": 4298181,
+      "weight": 0.61,
+      "sector": "소프트웨어"
+    },
+    {
+      "ticker": "AGLT",
+      "name": "Agility Robotics Inc",
+      "shares": 394,
+      "value_krw": 4242565,
+      "weight": 0.6,
+      "sector": "미분류"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corp",
+      "shares": 21,
+      "value_krw": 4064987,
+      "weight": 0.58,
+      "sector": "반도체"
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne Inc",
+      "shares": 11,
+      "value_krw": 3451307,
+      "weight": 0.49,
+      "sector": "반도체"
+    }
+  ]
+}
